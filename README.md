@@ -7,14 +7,28 @@ An interactive UAE timeline from 2018 to 2026, carrying through to the 2071 cent
 ## The experience
 
 - Scroll the timeline as a time machine, with a dial that locks at 2071.
-- Build your own 2071 from three choices, then copy or remix the result.
+- Follow the **60-second tour** from the entry screen, or press **T**.
+- Every year ends with a **Seed / 2071** line and a primary source link.
+- Build your own 2071 from three choices, then **download or share a QR-coded card**.
 - Collect all nine year stamps in the Class 6A passport.
 - Use the custom cursor, tilt cards, and era-aware interactions on desktop.
 - On mobile, swipe between years or use the year controls.
 
-Press **P** to open the passport. Finish all nine years to unlock the ending.
+## A research trail, not a black box
 
-Made by Maaz, Steve, Ilan, Akshay, and Joash — Class 6A.
+The site makes three different kinds of claim visible:
+
+- **Recorded history / 2018–2026** — each chapter links to a source.
+- **Official plan / UAE Centennial 2071** — presented as policy, not prediction.
+- **Speculative / Build your 2071** — student design fiction, labelled in the builder.
+
+The sources panel at the bottom collects the main references, and every chapter carries its own link. Dates and figures are checked against public announcements available as of November 2026.
+
+## Presenter mode
+
+Add `?present=1` to the URL for a filled nine-stamp passport during a live demo. It writes nothing to storage; the real passport still starts empty.
+
+Press **P** to open the passport normally. Finish all nine years to unlock the ending.
 
 ## Run locally
 
@@ -24,4 +38,10 @@ Open `index.html` in a browser, or serve the folder:
 python -m http.server 4180
 ```
 
-Then visit http://127.0.0.1:4180.
+Then visit http://127.0.0.1:4180. The page is a single self-contained file and works offline once the web fonts have loaded.
+
+## Credits
+
+Made by Maaz, Steve, Ilan, Akshay, and Joash — Class 6A.
+
+The offline QR encoder is `qrcode-generator` v1.4.4 by Kazuhiko Arase, inlined under the MIT licence.

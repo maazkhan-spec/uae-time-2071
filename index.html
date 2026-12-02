@@ -7285,7 +7285,275 @@
       .cursor-ripples { display: none !important; }
     }
 
-  </style>
+  /* ----------------------------------------------------------
+   COMPETITION READINESS
+   Legibility, research trail, shareable horizon
+---------------------------------------------------------- */
+.chapter-foot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 18px;
+  align-items: start;
+  margin-top: 26px;
+  padding-top: 14px;
+  border-top: 1.5px dashed rgba(18, 61, 46, 0.24);
+}
+
+.chapter-seed {
+  max-width: 48ch;
+  margin: 0;
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.65;
+  letter-spacing: 0.015em;
+}
+
+.chapter-seed span {
+  display: inline-block;
+  margin-right: 8px;
+  color: var(--coral-ink);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.11em;
+  text-transform: uppercase;
+}
+
+.chapter-source {
+  margin: 0;
+  color: var(--paper-dim);
+  font-family: var(--mono);
+  font-size: 10px;
+  line-height: 1.55;
+  letter-spacing: 0.025em;
+  text-align: right;
+  text-transform: uppercase;
+}
+
+.chapter-source__type {
+  display: block;
+  margin-bottom: 3px;
+  color: var(--gold);
+  font-size: 8.5px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+}
+
+.chapter-source a {
+  color: var(--paper);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+.chapter-source a:hover { color: var(--coral-ink); }
+
+.research-key {
+  display: flex;
+  grid-column: 1 / -1;
+  flex-wrap: wrap;
+  gap: 7px 15px;
+  align-items: center;
+  width: fit-content;
+  max-width: 100%;
+  margin: 14px 0 0;
+  padding: 8px 12px;
+  border: 1px solid rgba(18, 61, 46, 0.18);
+  border-radius: 999px;
+  color: var(--paper-dim);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  line-height: 1.5;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.research-key span { display: inline-flex; gap: 6px; align-items: center; white-space: nowrap; }
+.timeline-intro .research-key { max-width: 100%; justify-self: start; font-size: 10.5px; color: var(--muted); line-height: 1.55; }
+.chapter-source { font-size: 11px; line-height: 1.55; }
+.chapter-source__type { font-size: 9px; }
+.chapter-seed { font-size: 12px; }
+.chrono__label { font-size: 9.5px; }
+.chrono__lock { font-size: 9px; }
+.passport__stamp-tag { font-size: 8px; }
+.passport__cert-copy { font-size: 12px; }
+.centennial-copy .horizon-label { max-width: 34ch; margin: 14px 0 0; padding: 7px 10px; font-size: 11px; line-height: 1.55; }
+.future-disclaimer { font-size: 11.5px; }
+.chapter-foot { grid-template-columns: 1fr; gap: 8px; }
+.chapter-source { text-align: left; }
+.horizon-label, .future-disclaimer { display: block; }
+.horizon-label { width: fit-content; max-width: 100%; }
+.future-disclaimer b { display: block; margin-bottom: 3px; }
+.research-key i { font-style: normal; color: var(--gold); font-size: 12px; line-height: 1; }
+.research-key .key-star { color: var(--coral-ink); }
+
+.horizon-label,
+.future-disclaimer {
+  display: inline-flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  align-items: center;
+  margin: 17px 0 0;
+  padding: 7px 11px;
+  border: 1px solid rgba(18, 61, 46, 0.2);
+  border-radius: 999px;
+  color: var(--paper-dim);
+  font-family: var(--mono);
+  font-size: 9.5px;
+  line-height: 1.5;
+  letter-spacing: 0.035em;
+  text-transform: uppercase;
+}
+
+.horizon-label b,
+.future-disclaimer b { color: var(--coral-ink); font-weight: 700; }
+
+.future-disclaimer {
+  margin: 0 0 17px;
+  border-radius: 8px;
+  font-size: 10px;
+  line-height: 1.55;
+  text-transform: none;
+  letter-spacing: 0.01em;
+}
+
+.gate-tour {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  padding: 10px 2px;
+  border-bottom: 1.5px solid rgba(18, 61, 46, 0.28);
+  color: var(--paper);
+  font-family: var(--mono);
+  font-size: 10px;
+  font-weight: 500;
+  letter-spacing: 0.07em;
+  text-transform: uppercase;
+  transition: color 0.25s ease, border-color 0.25s ease;
+}
+
+.gate-tour:hover,
+.gate-tour:focus-visible {
+  color: var(--coral-ink);
+  border-color: var(--coral-ink);
+  outline: none;
+}
+
+.gate-tour__play {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex: none;
+  border-radius: 50%;
+  background: var(--sun);
+  color: var(--paper);
+  font-size: 9px;
+  line-height: 1;
+}
+
+/* Projector-friendly functional type */
+.site-nav { font-size: 10.5px; }
+.gate-kicker { font-size: 9.5px; }
+.gate-sound { font-size: 9.5px; }
+.gate-foot { font-size: 9px; }
+.gate-credit { font-size: 9px; }
+.enter-button { font-size: 11px; }
+.btn { font-size: 11px; }
+.eyebrow { font-size: 9.5px; }
+.section-id { font-size: 10.5px; }
+.threads-label { font-size: 9.5px; }
+.threads-status { font-size: 10.5px; line-height: 1.5; }
+.thread-btn__desc { font-size: 8.5px; }
+.thread-btn__num,
+.thread-btn__count { font-size: 8px; }
+.chapter-top { font-size: 9.5px; }
+.chapter-count { font-size: 8.5px; }
+.chapter-tag { font-size: 9.5px; }
+.art-meta { font-size: 8.5px; }
+.art-caption { font-size: 9px; }
+.chapter-copy .kicker { font-size: 11px; }
+.chapter-lede { font-size: 15px; line-height: 1.65; }
+.moment dt { font-size: 10px; }
+.moment dd { font-size: 13px; line-height: 1.6; }
+.moment dd strong { font-size: 13.5px; }
+.chapter-step__tag,
+.chapter-step__dir { font-size: 9.5px; }
+.chrono__label { font-size: 8.5px; }
+.chrono__lock { font-size: 8px; }
+.chrono__target span { font-size: 8.5px; }
+.chrono__step { font-size: 14px; }
+.passport-launcher__label { font-size: 9.5px; }
+#passportRingCount { font-size: 9px; }
+.passport__kicker { font-size: 10px; }
+.passport__progress-row { font-size: 9.5px; }
+.passport__hint { font-size: 10px; line-height: 1.5; }
+.passport__stamp-tag { font-size: 7.5px; line-height: 1.35; }
+.passport__locked p { font-size: 11.5px; }
+.passport__cert-top { font-size: 8.5px; }
+.passport__cert-kicker { font-size: 8.5px; }
+.passport__cert-copy { font-size: 11.5px; line-height: 1.55; }
+.passport__cert-foot { font-size: 8.5px; line-height: 1.5; }
+.future-result__label { font-size: 9.5px; }
+.future-line { font-size: clamp(1.1rem, 1.9vw, 1.4rem); }
+.future-card__top,
+.future-card__foot { font-size: 8px; }
+.future-action { padding: 8px 10px; font-size: 10px; line-height: 1.3; }
+.future-status { min-height: 1.4em; font-size: 10px; line-height: 1.45; }
+.future-group legend { font-size: 9.5px; }
+.future-choice { font-size: 11px; }
+.footer h3 { font-size: 10.5px; }
+.footer-links a { font-size: 10.5px; line-height: 1.55; }
+
+@media (max-width: 860px) {
+  .chapter-foot { grid-template-columns: 1fr; gap: 8px; }
+  .chapter-source { text-align: left; }
+  .research-key { border-radius: 12px; }
+}
+
+@media (max-width: 760px) {
+  .site-nav { font-size: 10px; }
+  .chapter-foot { margin-top: 22px; }
+  .chapter-seed { font-size: 11.5px; }
+}
+
+@media (max-width: 520px) {
+  .gate-actions { gap: 10px; }
+  .gate-tour { width: 100%; justify-content: flex-start; padding: 8px 2px; }
+  .gate-sound { align-self: flex-start; }
+  .gate-foot { font-size: 8.5px; }
+  .gate-credit { font-size: 8.5px; }
+  .research-key { display: grid; gap: 5px; width: 100%; border-radius: 10px; }
+  .research-key span { white-space: normal; }
+  .future-action { font-size: 10px; }
+}
+
+/* Final cascade: labels that must stay legible at projector distance */
+.chapter-foot { grid-template-columns: 1fr; gap: 8px; }
+.chapter-source { text-align: left; font-size: 11px; }
+.horizon-label, .future-disclaimer { display: block; }
+.horizon-label { width: fit-content; max-width: 100%; }
+.centennial-copy .horizon-label { max-width: 34ch; margin: 14px 0 0; padding: 7px 10px; font-size: 11px; line-height: 1.55; }
+.future-disclaimer { font-size: 11.5px; }
+.future-disclaimer b { display: block; margin-bottom: 3px; }
+.chrono__label { font-size: 9.5px; }
+.chrono__lock { font-size: 9px; }
+.passport__stamp-tag { font-size: 8px; }
+.gate-tour { padding: 10px 13px; border: 1px solid rgba(18, 61, 46, 0.18); border-radius: 999px; background: rgba(255, 253, 246, 0.55); font-size: 10.5px; font-weight: 600; }
+.gate-tour:hover, .gate-tour:focus-visible { background: rgba(255, 253, 246, 0.9); border-color: var(--coral-ink); }
+.horizon-label { text-transform: none; letter-spacing: 0; }
+.horizon-label b { display: block; margin: 0 0 3px; font-size: 9.5px; letter-spacing: 0.08em; text-transform: uppercase; }
+.centennial-copy .horizon-label { border-radius: 8px; border-color: rgba(255, 253, 246, 0.24); background: rgba(255, 253, 246, 0.06); color: rgba(255, 253, 246, 0.92); font-size: 11.5px; }
+@media (max-width: 760px) {
+ .chapter-seed { font-size: 11.5px; }
+ .centennial-copy .horizon-label { font-size: 10.5px; }
+ .future-disclaimer { font-size: 11px; }
+ .chrono__label { font-size: 9px; }
+ .chrono__lock { font-size: 8.5px; }
+ .gate-tour { padding: 10px 13px; }
+}
+</style>
 </head>
 <body>
 <a class="skip-link" href="#timeline">Skip to the timeline</a>
@@ -7304,7 +7572,11 @@
           <span>Enter the timeline</span>
           <span class="enter-button__icon" aria-hidden="true">↘</span>
         </button>
-        <button class="gate-sound" type="button" data-sound-toggle aria-pressed="false" aria-label="Enable ambient sound">
+        <button class="gate-tour" id="tourExperience" type="button" aria-label="Enter and play the 60-second guided tour">
+ <span class="gate-tour__play" aria-hidden="true">▶</span>
+ <span>60-second tour</span>
+ </button>
+ <button class="gate-sound" type="button" data-sound-toggle aria-pressed="false" aria-label="Enable ambient sound">
           <span class="sound-bars" aria-hidden="true"><i></i><i></i><i></i></span>
           <span data-sound-label>Sound off</span>
         </button>
@@ -7356,7 +7628,7 @@
 
 <div class="chrono" id="chrono" aria-hidden="true">
   <div class="chrono__readout">
-    <button class="chrono__tour" id="chronoTour" type="button" aria-pressed="false" aria-label="Play the guided timeline tour" aria-keyshortcuts="T" title="Play guided tour">
+    <button class="chrono__tour" id="chronoTour" type="button" aria-pressed="false" aria-label="Play the 60-second guided timeline tour" aria-keyshortcuts="T" title="Play guided tour">
       <span class="chrono__tour-icon" aria-hidden="true"></span>
     </button>
     <div class="chrono__readout-copy" aria-hidden="true">
@@ -7511,6 +7783,11 @@
       <h2 class="timeline-title" id="timeline-title">2018 <span>→</span> 2026</h2>
       <p>Nine years of firsts, openings and leaps. Move through the chapters at your own pace — each mark is a moment when the map changed.<span class="threads-invite"> Or follow an undercurrent beneath them.</span></p>
       <p class="mobile-swipe-hint"><span aria-hidden="true">← →</span> Swipe between years — or tap a plate to inspect it.</p>
+ <p class="research-key" aria-label="Research key">
+ <span><i aria-hidden="true">●</i>Recorded history / 2018–2026</span>
+ <span><i aria-hidden="true">○</i>Official plan / 2071</span>
+ <span><i class="key-star" aria-hidden="true">✦</i>Speculative / your 2071</span>
+ </p>
 
       <div class="threads" id="undercurrents" role="group" aria-labelledby="threadsLabel">
         <div class="threads-head">
@@ -7591,6 +7868,10 @@
               <p class="kicker">The founder’s year</p>
               <h3>Looking back,<br><em>to look further.</em></h3>
               <p class="chapter-lede">The UAE marks 100 years since the birth of Sheikh Zayed. A year of remembrance becomes a mandate for the future — and the country’s first VAT signals a more diversified economy.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>A country that remembers its founder learns to think beyond one lifetime.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2018</span><a href="https://moe.gov.ae/en/mediacenter/news/pages/100zayed.aspx" target="_blank" rel="noreferrer">Ministry of Education — Year of Zayed ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2018-01-01">Jan 01</time></dt><dd><strong>A new economic chapter.</strong>VAT is introduced at 5 percent, part of a wider drive to diversify revenue beyond oil.</dd></div>
                 <div class="moment"><dt><time datetime="2018-10-29">Oct 29</time></dt><dd><strong>KhalifaSat reaches orbit.</strong>The first satellite designed and built entirely in the UAE launches from Japan.</dd></div>
@@ -7625,6 +7906,10 @@
               <p class="kicker">The year of tolerance</p>
               <h3>Open doors,<br><em>wider horizons.</em></h3>
               <p class="chapter-lede">Pope Francis becomes the first pontiff to visit the Arabian Peninsula. Months later, Hazza Al Mansouri carries the UAE flag into space.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>Tolerance is not a theme for one year; it becomes the social furniture of 2071.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2019</span><a href="https://theyearoftolerance.ae/about-us/" target="_blank" rel="noreferrer">Year of Tolerance — about ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2019-02-04">Feb 04</time></dt><dd><strong>The Human Fraternity Document.</strong>Pope Francis and Grand Imam Ahmed El-Tayeb sign a landmark call for peace in Abu Dhabi.</dd></div>
                 <div class="moment"><dt><time datetime="2019-09-25">Sep 25</time></dt><dd><strong>The first Emirati in space.</strong>Hazza Al Mansouri launches to the International Space Station aboard Soyuz MS-15.</dd></div>
@@ -7660,6 +7945,10 @@
               <p class="kicker">A leap beyond Earth</p>
               <h3>From the desert<br><em>to Mars.</em></h3>
               <p class="chapter-lede">The Hope Probe lifts off, carrying the first Arab mission to Mars. On the ground, Barakah joins the grid and the Abraham Accords redraw regional ties.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>A glance at Mars changes the scale of what a small nation believes it can attempt.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2020</span><a href="https://www.wam.ae/en/article/hszram9e-hope-probe-lifts-off-from-japan-uae-makes-history" target="_blank" rel="noreferrer">WAM — Hope Probe lifts off ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2020-07-20">Jul 20</time></dt><dd><strong>Hope launches.</strong>The Emirates Mars Mission begins its seven-month journey from Tanegashima, Japan.</dd></div>
                 <div class="moment"><dt><time datetime="2020-08-01">Aug 01</time></dt><dd><strong>Barakah connects.</strong>Unit 1 of the Arab world’s first nuclear energy plant feeds the national grid.</dd></div>
@@ -7696,6 +7985,10 @@
               <p class="kicker">The golden jubilee</p>
               <h3>Fifty years young.<br><em>A world stage.</em></h3>
               <p class="chapter-lede">Hope enters Mars orbit. Expo 2020 Dubai opens its gates. And on 2 December, the Union turns fifty — looking back at a remarkable first half-century.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>Fifty years becomes a rehearsal for one hundred; the golden jubilee sets the century’s ambition.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2021</span><a href="https://www.mediaoffice.abudhabi/en/government-affairs/uae-golden-jubilee-committee-governs-year-long-grand-celebrations-marking-50-years-of-uae/" target="_blank" rel="noreferrer">Abu Dhabi Media Office — Golden Jubilee ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2021-02-09">Feb 09</time></dt><dd><strong>Mars orbit achieved.</strong>The UAE becomes the first Arab country to reach Mars, and the fifth space agency ever to do so.</dd></div>
                 <div class="moment"><dt><time datetime="2021-10-01">Oct 01</time></dt><dd><strong>Expo 2020 Dubai opens.</strong>192 nations gather for the largest cultural event ever held in the region.</dd></div>
@@ -7735,6 +8028,10 @@
               <p class="kicker">A new chapter</p>
               <h3>Continuity,<br><em>carried forward.</em></h3>
               <p class="chapter-lede">Sheikh Mohamed bin Zayed Al Nahyan is elected President. A new ten-year vision, We the UAE 2031, sets the course for the next phase of the Union.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>A new leadership chapter turns continuity into a plan that reaches beyond one government term.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2022</span><a href="https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/we-the-uae-2031-vision/" target="_blank" rel="noreferrer">UAE Government — We the UAE 2031 ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2022-05-14">May 14</time></dt><dd><strong>A new President.</strong>The Federal Supreme Council elects Sheikh Mohamed bin Zayed Al Nahyan as President of the UAE.</dd></div>
                 <div class="moment"><dt><time datetime="2022-03-24">Mar 24</time></dt><dd><strong>Barakah Unit 2 online.</strong>A second reactor enters commercial operation at the Al Dhafra plant.</dd></div>
@@ -7769,6 +8066,10 @@
               <p class="kicker">The year of the long stay</p>
               <h3>A seat at<br><em>the table.</em></h3>
               <p class="chapter-lede">Sultan Al Neyadi becomes the first Arab astronaut on a long-duration mission aboard the ISS. In Dubai, COP28 brings the world together to confront the climate crisis.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>The long stay in orbit and the climate summit make one point: no future is national alone.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2023</span><a href="https://www.cop28.com/en/" target="_blank" rel="noreferrer">COP28 UAE ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2023-03-02">Mar 02</time></dt><dd><strong>Six months in orbit.</strong>Sultan Al Neyadi launches on SpaceX Crew-6, beginning the longest Arab space mission to date.</dd></div>
                 <div class="moment"><dt><time datetime="2023-11-30">Nov 30</time></dt><dd><strong>COP28 opens in Dubai.</strong>The first Global Stocktake concludes with a historic agreement to transition away from fossil fuels.</dd></div>
@@ -7805,6 +8106,10 @@
               <p class="kicker">A complete energy story</p>
               <h3>Four units.<br><em>One clear signal.</em></h3>
               <p class="chapter-lede">Barakah becomes the first fully operational nuclear plant in the Arab world. On the global stage, the UAE joins BRICS and leaves the FATF grey list.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>A complete energy story gives 2071 the right to imagine growth without smoke.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2024</span><a href="https://ewec.ae/existing-plant/barakah-nuclear-energy-plant" target="_blank" rel="noreferrer">EWEC — Barakah ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2024-01-01">Jan 01</time></dt><dd><strong>BRICS membership.</strong>The UAE joins the expanded bloc, deepening its role in a shifting global economy.</dd></div>
                 <div class="moment"><dt><time datetime="2024-02-23">Feb 23</time></dt><dd><strong>Off the grey list.</strong>The Financial Action Task Force removes the UAE from its watchlist after major reforms.</dd></div>
@@ -7841,6 +8146,10 @@
               <p class="kicker">The year of community</p>
               <h3>Technology<br><em>with a human pulse.</em></h3>
               <p class="chapter-lede">MBZ-SAT, the region’s most advanced Earth-observation satellite, reaches orbit — designed and built entirely by Emirati engineers. The national theme turns to community.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>Technology built at home, for home, becomes the human pulse of the centennial.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / 2025</span><a href="https://www.mbrsc.ae/mbrsc-announces-the-successful-launch-of-mbz-sat-the-most-advanced-satellite-in-the-region/" target="_blank" rel="noreferrer">MBRSC — MBZ-SAT ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2025-01-14">Jan 14</time></dt><dd><strong>MBZ-SAT launches.</strong>The satellite lifts off aboard a SpaceX Falcon 9 from Vandenberg Space Force Base.</dd></div>
                 <div class="moment"><dt><time datetime="2025-01-27">Jan 27</time></dt><dd><strong>Year of Community.</strong>Under the slogan Hand in Hand, the UAE focuses on family, belonging and shared responsibility.</dd></div>
@@ -7879,6 +8188,10 @@
               <p class="kicker">The nation on rails</p>
               <h3>A country<br><em>connected.</em></h3>
               <p class="chapter-lede">Etihad Rail carries its first paying passengers, linking Fujairah and Abu Dhabi in 1 hour 45 minutes. A new national passenger network begins — and the timeline arrives in the present.</p>
+ <div class="chapter-foot">
+ <p class="chapter-seed"><span>Seed / 2071</span>A country connected by rail is a country that can imagine a single, shared future.</p>
+ <p class="chapter-source"><span class="chapter-source__type">● Recorded / as of Nov 2026</span><a href="https://corporate.etihadrail.ae/en/newsroom/press/the-uaes-first-national-passenger-rail-service-begins-as-etihad-rail-welcomes-first-paying-passengers" target="_blank" rel="noreferrer">Etihad Rail — first passenger service ↗</a></p>
+ </div>
               <dl class="moments">
                 <div class="moment"><dt><time datetime="2026-06-30">Jun 30</time></dt><dd><strong>First scheduled passenger service.</strong>The inaugural train departs Fujairah at 5:34am and reaches Abu Dhabi at 7:19am.</dd></div>
                 <div class="moment"><dt><time datetime="2026-09-30">Sep 30</time></dt><dd><strong>The national network opens.</strong>Passenger services begin between Abu Dhabi, Dubai and Fujairah, with Dubai Station linked to the Metro.</dd></div>
@@ -7915,6 +8228,7 @@
           <h2 id="centennial-title">The next <em>century</em> starts now.</h2>
           <p>The UAE Centennial 2071 is a five-decade blueprint, launched in 2017, to make the Emirates the best country in the world by its 100th year. It is less a finish line than a direction of travel.</p>
           <p class="mono">UAE Centennial 2071 / A fifty-year horizon</p>
+ <p class="horizon-label"><b>Official plan</b> The strategy is real. The century is still being written.</p>
         </div>
       </div>
 
@@ -8032,7 +8346,9 @@
           <p>Three choices. One horizon. Pick how the UAE moves, lives and remembers — then keep the version you want to carry forward. There is no wrong answer here.</p>
         </div>
 
-        <div class="future-grid">
+        <p class="future-disclaimer"><b>Speculative / design fiction</b> Your choices are a student imagining, not a government forecast. The real plans are above.</p>
+
+<div class="future-grid">
           <div class="future-stage" id="futureStage" data-mobility="rail" data-nature="green" data-culture="open" role="img" aria-label="A generated 2071 horizon: rail and walking, green cities, open culture.">
             <div class="future-scene" aria-hidden="true">
               <span class="future-sun"></span>
@@ -8121,7 +8437,9 @@
               </div>
               <p class="future-status" id="futureStatus" role="status"></p>
               <div class="future-actions">
-                <button class="future-action future-action--primary" id="futureCopy" type="button">Copy my 2071</button>
+                <button class="future-action future-action--primary" id="futureDownload" type="button">Download card</button>
+ <button class="future-action" id="futureShare" type="button">Share</button>
+ <button class="future-action" id="futureCopy" type="button">Copy line</button>
                 <button class="future-action" id="futureRemix" type="button">Surprise me</button>
               </div>
             </div>
@@ -8219,7 +8537,7 @@
         <h3>Sources &amp; further reading</h3>
         <div class="footer-links">
           <a href="https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/strategies-plans-and-visions/innovation-and-future-shaping/uae-centennial-2071" target="_blank" rel="noreferrer">UAE Government Portal — UAE Centennial 2071</a>
-          <a href="https://uaecabinet.ae/en/news/mohammed-bin-rashid-launches-five-decade-government-plan-uae-centennial-2071" target="_blank" rel="noreferrer">UAE Cabinet — the five-decade plan</a>
+          <a href="https://www.wam.ae/en/article/hszr5hy4-uae-cabinet-approves-annual-%E2%80%98uae-centennial-2071%E2%80%99" target="_blank" rel="noreferrer">WAM — the Cabinet tracks the 2071 plan</a>
           <a href="https://www.thenationalnews.com/uae/heritage/2023/11/28/uae-timeline-1971-2023/" target="_blank" rel="noreferrer">The National — a timeline of UAE history</a>
           <a href="https://corporate.etihadrail.ae/en/newsroom/press/the-uaes-first-national-passenger-rail-service-begins-as-etihad-rail-welcomes-first-paying-passengers" target="_blank" rel="noreferrer">Etihad Rail — first national passenger service</a>
           <a href="https://corporate.etihadrail.ae/en/newsroom/press/uae-president-travels-aboard-etihad-rail-from-abu" target="_blank" rel="noreferrer">Etihad Rail — Dubai Station and national network</a>
@@ -8229,7 +8547,7 @@
 
       <div>
         <h3>About this study</h3>
-        <p style="color: rgba(255, 253, 246, 0.72); font-size: 11.5px; line-height: 1.75; font-weight: 400;">This is an independent editorial design study, not an official UAE government website. Dates and figures follow public announcements available as of November 2026.</p>
+        <p style="color: rgba(255, 253, 246, 0.72); font-size: 11.5px; line-height: 1.75; font-weight: 400;">This is an independent editorial design study, not an official UAE government website. Dates and figures follow public announcements available as of November 2026; each chapter links to a source. The 2071 plan is official policy, while the horizon you build in the lab is speculative design fiction — not a forecast.</p>
         <p style="margin-top: 14px; color: rgba(255, 253, 246, 0.58); font-size: 10.5px; line-height: 1.7; font-weight: 400;">Visual language inspired by the time-machine interface of <a href="https://www.web-rewind.com/" target="_blank" rel="noreferrer" style="color: var(--sun); text-decoration: underline; text-underline-offset: 3px;">Web Rewind</a> by Opera.</p>
       </div>
     </div>
@@ -8967,6 +9285,17 @@
     };
 
     enterButton.addEventListener("click", enterNow);
+
+ const tourExperience = document.getElementById("tourExperience");
+ if (tourExperience) {
+ tourExperience.addEventListener("click", () => {
+ entryTarget = null;
+ enterNow();
+ window.setTimeout(() => {
+ if (typeof startTour === "function") startTour();
+ }, 760);
+ });
+ }
     gate.addEventListener("keydown", (event) => {
       if (event.key === "Escape") {
         event.preventDefault();
@@ -9368,8 +9697,8 @@
     if (chrono) chrono.classList.remove("is-touring");
     if (chronoTour) {
       chronoTour.setAttribute("aria-pressed", "false");
-      chronoTour.setAttribute("aria-label", "Play the guided timeline tour");
-      chronoTour.title = "Play guided tour";
+      chronoTour.setAttribute("aria-label", "Play the 60-second guided timeline tour");
+      chronoTour.title = "Play 60-second guided tour";
     }
     if (chronoLabel) chronoLabel.textContent = "Chronometer";
     if (wasActive && (!options || !options.silent)) wakeChrono();
@@ -10420,7 +10749,8 @@
     if (target.closest(".pillar-tab")) return "View";
     if (target.closest(".footer-signature")) return "Class 6A";
     if (target.closest(".hero-visual")) return "Orbit";
-    if (target.closest(".enter-button")) return "Enter";
+    if (target.closest(".gate-tour")) return "Play";
+ if (target.closest(".enter-button")) return "Enter";
     if (target.closest(".gate-sound, .sound-toggle")) return "Sound";
     if (target.closest("#chronoPrev")) return "Back";
     if (target.closest("#chronoNext")) return "Next";
@@ -10436,7 +10766,9 @@
     if (target.closest(".passport__stamp")) return target.closest(".passport__stamp").classList.contains("is-stamped") ? "Revisit" : "Visit";
     if (target.closest(".passport__certificate")) return "Class 6A";
     if (target.closest(".future-choice")) return "Choose";
-    if (target.closest("#futureCopy")) return "Copy";
+    if (target.closest("#futureDownload")) return "Save";
+ if (target.closest("#futureShare")) return "Share";
+ if (target.closest("#futureCopy")) return "Copy";
     if (target.closest("#futureRemix")) return "Remix";
     if (target.closest(".future-stage")) return "Imagine";
     if (target.closest(".future-card")) return "2071";
@@ -10649,7 +10981,11 @@
      ========================================================== */
   const stage = document.getElementById("futureStage");
   if (stage) {
-    const FUTURE_STORE = "uaetime.future.v1";
+    /* qrcode-generator v1.4.4 — (c) Kazuhiko Arase, MIT. Inlined so this page works offline. */
+ var qrcode=(function(){var P=function(x,w){var g=236,l=17,n=x,s=O[w],t=null,r=0,h=null,i=[],v={},_=function(a,f){r=n*4+17,t=(function(e){for(var u=new Array(e),o=0;o<e;o+=1){u[o]=new Array(e);for(var d=0;d<e;d+=1)u[o][d]=null}return u})(r),B(0,0),B(r-7,0),B(0,r-7),E(),T(),m(a,f),n>=7&&N(a),h==null&&(h=nr(n,s,i)),U(h,f)},B=function(a,f){for(var e=-1;e<=7;e+=1)if(!(a+e<=-1||r<=a+e))for(var u=-1;u<=7;u+=1)f+u<=-1||r<=f+u||(0<=e&&e<=6&&(u==0||u==6)||0<=u&&u<=6&&(e==0||e==6)||2<=e&&e<=4&&2<=u&&u<=4?t[a+e][f+u]=!0:t[a+e][f+u]=!1)},y=function(){for(var a=0,f=0,e=0;e<8;e+=1){_(!0,e);var u=k.getLostPoint(v);(e==0||a>u)&&(a=u,f=e)}return f},T=function(){for(var a=8;a<r-8;a+=1)t[a][6]==null&&(t[a][6]=a%2==0);for(var f=8;f<r-8;f+=1)t[6][f]==null&&(t[6][f]=f%2==0)},E=function(){for(var a=k.getPatternPosition(n),f=0;f<a.length;f+=1)for(var e=0;e<a.length;e+=1){var u=a[f],o=a[e];if(t[u][o]==null)for(var d=-2;d<=2;d+=1)for(var c=-2;c<=2;c+=1)d==-2||d==2||c==-2||c==2||d==0&&c==0?t[u+d][o+c]=!0:t[u+d][o+c]=!1}},N=function(a){for(var f=k.getBCHTypeNumber(n),e=0;e<18;e+=1){var u=!a&&(f>>e&1)==1;t[Math.floor(e/3)][e%3+r-8-3]=u}for(var e=0;e<18;e+=1){var u=!a&&(f>>e&1)==1;t[e%3+r-8-3][Math.floor(e/3)]=u}},m=function(a,f){for(var e=s<<3|f,u=k.getBCHTypeInfo(e),o=0;o<15;o+=1){var d=!a&&(u>>o&1)==1;o<6?t[o][8]=d:o<8?t[o+1][8]=d:t[r-15+o][8]=d}for(var o=0;o<15;o+=1){var d=!a&&(u>>o&1)==1;o<8?t[8][r-o-1]=d:o<9?t[8][15-o-1+1]=d:t[8][15-o-1]=d}t[r-8][8]=!a},U=function(a,f){for(var e=-1,u=r-1,o=7,d=0,c=k.getMaskFunction(f),p=r-1;p>0;p-=2)for(p==6&&(p-=1);;){for(var b=0;b<2;b+=1)if(t[u][p-b]==null){var C=!1;d<a.length&&(C=(a[d]>>>o&1)==1);var A=c(u,p-b);A&&(C=!C),t[u][p-b]=C,o-=1,o==-1&&(d+=1,o=7)}if(u+=e,u<0||r<=u){u-=e,e=-e;break}}},H=function(a,f){for(var e=0,u=0,o=0,d=new Array(f.length),c=new Array(f.length),p=0;p<f.length;p+=1){var b=f[p].dataCount,C=f[p].totalCount-b;u=Math.max(u,b),o=Math.max(o,C),d[p]=new Array(b);for(var A=0;A<d[p].length;A+=1)d[p][A]=255&a.getBuffer()[A+e];e+=b;var R=k.getErrorCorrectPolynomial(C),I=K(d[p],R.getLength()-1),S=I.mod(R);c[p]=new Array(R.getLength()-1);for(var A=0;A<c[p].length;A+=1){var X=A+S.getLength()-c[p].length;c[p][A]=X>=0?S.getAt(X):0}}for(var Z=0,A=0;A<f.length;A+=1)Z+=f[A].totalCount;for(var J=new Array(Z),Q=0,A=0;A<u;A+=1)for(var p=0;p<f.length;p+=1)A<d[p].length&&(J[Q]=d[p][A],Q+=1);for(var A=0;A<o;A+=1)for(var p=0;p<f.length;p+=1)A<c[p].length&&(J[Q]=c[p][A],Q+=1);return J},nr=function(a,f,e){for(var u=Y.getRSBlocks(a,f),o=G(),d=0;d<e.length;d+=1){var c=e[d];o.put(c.getMode(),4),o.put(c.getLength(),k.getLengthInBits(c.getMode(),a)),c.write(o)}for(var p=0,d=0;d<u.length;d+=1)p+=u[d].dataCount;if(o.getLengthInBits()>p*8)throw"code length overflow. ("+o.getLengthInBits()+">"+p*8+")";for(o.getLengthInBits()+4<=p*8&&o.put(0,4);o.getLengthInBits()%8!=0;)o.putBit(!1);for(;!(o.getLengthInBits()>=p*8||(o.put(g,8),o.getLengthInBits()>=p*8));)o.put(l,8);return H(o,u)};v.addData=function(a,f){f=f||"Byte";var e=null;switch(f){case"Numeric":e=$(a);break;case"Alphanumeric":e=W(a);break;case"Byte":e=V(a);break;case"Kanji":e=q(a);break;default:throw"mode:"+f}i.push(e),h=null},v.isDark=function(a,f){if(a<0||r<=a||f<0||r<=f)throw a+","+f;return t[a][f]},v.getModuleCount=function(){return r},v.make=function(){if(n<1){for(var a=1;a<40;a++){for(var f=Y.getRSBlocks(a,s),e=G(),u=0;u<i.length;u++){var o=i[u];e.put(o.getMode(),4),e.put(o.getLength(),k.getLengthInBits(o.getMode(),a)),o.write(e)}for(var d=0,u=0;u<f.length;u++)d+=f[u].dataCount;if(e.getLengthInBits()<=d*8)break}n=a}_(!1,y())},v.createTableTag=function(a,f){a=a||2,f=typeof f>"u"?a*4:f;var e="";e+='<table style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: "+f+"px;",e+='">',e+="<tbody>";for(var u=0;u<v.getModuleCount();u+=1){e+="<tr>";for(var o=0;o<v.getModuleCount();o+=1)e+='<td style="',e+=" border-width: 0px; border-style: none;",e+=" border-collapse: collapse;",e+=" padding: 0px; margin: 0px;",e+=" width: "+a+"px;",e+=" height: "+a+"px;",e+=" background-color: ",e+=v.isDark(u,o)?"#000000":"#ffffff",e+=";",e+='"/>';e+="</tr>"}return e+="</tbody>",e+="</table>",e},v.createSvgTag=function(a,f,e,u){var o={};typeof arguments[0]=="object"&&(o=arguments[0],a=o.cellSize,f=o.margin,e=o.alt,u=o.title),a=a||2,f=typeof f>"u"?a*4:f,e=typeof e=="string"?{text:e}:e||{},e.text=e.text||null,e.id=e.text?e.id||"qrcode-description":null,u=typeof u=="string"?{text:u}:u||{},u.text=u.text||null,u.id=u.text?u.id||"qrcode-title":null;var d=v.getModuleCount()*a+f*2,c,p,b,C,A="",R;for(R="l"+a+",0 0,"+a+" -"+a+",0 0,-"+a+"z ",A+='<svg version="1.1" xmlns="http://www.w3.org/2000/svg"',A+=o.scalable?"":' width="'+d+'px" height="'+d+'px"',A+=' viewBox="0 0 '+d+" "+d+'" ',A+=' preserveAspectRatio="xMinYMin meet"',A+=u.text||e.text?' role="img" aria-labelledby="'+F([u.id,e.id].join(" ").trim())+'"':"",A+=">",A+=u.text?'<title id="'+F(u.id)+'">'+F(u.text)+"</title>":"",A+=e.text?'<description id="'+F(e.id)+'">'+F(e.text)+"</description>":"",A+='<rect width="100%" height="100%" fill="white" cx="0" cy="0"/>',A+='<path d="',b=0;b<v.getModuleCount();b+=1)for(C=b*a+f,c=0;c<v.getModuleCount();c+=1)v.isDark(b,c)&&(p=c*a+f,A+="M"+p+","+C+R);return A+='" stroke="transparent" fill="black"/>',A+="</svg>",A},v.createDataURL=function(a,f){a=a||2,f=typeof f>"u"?a*4:f;var e=v.getModuleCount()*a+f*2,u=f,o=e-f;return er(e,e,function(d,c){if(u<=d&&d<o&&u<=c&&c<o){var p=Math.floor((d-u)/a),b=Math.floor((c-u)/a);return v.isDark(b,p)?0:1}else return 1})},v.createImgTag=function(a,f,e){a=a||2,f=typeof f>"u"?a*4:f;var u=v.getModuleCount()*a+f*2,o="";return o+="<img",o+=' src="',o+=v.createDataURL(a,f),o+='"',o+=' width="',o+=u,o+='"',o+=' height="',o+=u,o+='"',e&&(o+=' alt="',o+=F(e),o+='"'),o+="/>",o};var F=function(a){for(var f="",e=0;e<a.length;e+=1){var u=a.charAt(e);switch(u){case"<":f+="&lt;";break;case">":f+="&gt;";break;case"&":f+="&amp;";break;case'"':f+="&quot;";break;default:f+=u;break}}return f},ar=function(a){var f=1;a=typeof a>"u"?f*2:a;var e=v.getModuleCount()*f+a*2,u=a,o=e-a,d,c,p,b,C,A={"\u2588\u2588":"\u2588","\u2588 ":"\u2580"," \u2588":"\u2584","  ":" "},R={"\u2588\u2588":"\u2580","\u2588 ":"\u2580"," \u2588":" ","  ":" "},I="";for(d=0;d<e;d+=2){for(p=Math.floor((d-u)/f),b=Math.floor((d+1-u)/f),c=0;c<e;c+=1)C="\u2588",u<=c&&c<o&&u<=d&&d<o&&v.isDark(p,Math.floor((c-u)/f))&&(C=" "),u<=c&&c<o&&u<=d+1&&d+1<o&&v.isDark(b,Math.floor((c-u)/f))?C+=" ":C+="\u2588",I+=a<1&&d+1>=o?R[C]:A[C];I+=`
+`}return e%2&&a>0?I.substring(0,I.length-e-1)+Array(e+1).join("\u2580"):I.substring(0,I.length-1)};return v.createASCII=function(a,f){if(a=a||1,a<2)return ar(f);a-=1,f=typeof f>"u"?a*2:f;var e=v.getModuleCount()*a+f*2,u=f,o=e-f,d,c,p,b,C=Array(a+1).join("\u2588\u2588"),A=Array(a+1).join("  "),R="",I="";for(d=0;d<e;d+=1){for(p=Math.floor((d-u)/a),I="",c=0;c<e;c+=1)b=1,u<=c&&c<o&&u<=d&&d<o&&v.isDark(p,Math.floor((c-u)/a))&&(b=0),I+=b?C:A;for(p=0;p<a;p+=1)R+=I+`
+`}return R.substring(0,R.length-1)},v.renderTo2dContext=function(a,f){f=f||2;for(var e=v.getModuleCount(),u=0;u<e;u++)for(var o=0;o<e;o++)a.fillStyle=v.isDark(u,o)?"black":"white",a.fillRect(u*f,o*f,f,f)},v};P.stringToBytesFuncs={default:function(x){for(var w=[],g=0;g<x.length;g+=1){var l=x.charCodeAt(g);w.push(l&255)}return w}},P.stringToBytes=P.stringToBytesFuncs.default,P.createStringToBytes=function(x,w){var g=(function(){for(var n=rr(x),s=function(){var T=n.read();if(T==-1)throw"eof";return T},t=0,r={};;){var h=n.read();if(h==-1)break;var i=s(),v=s(),_=s(),B=String.fromCharCode(h<<8|i),y=v<<8|_;r[B]=y,t+=1}if(t!=w)throw t+" != "+w;return r})(),l=63;return function(n){for(var s=[],t=0;t<n.length;t+=1){var r=n.charCodeAt(t);if(r<128)s.push(r);else{var h=g[n.charAt(t)];typeof h=="number"?(h&255)==h?s.push(h):(s.push(h>>>8),s.push(h&255)):s.push(l)}}return s}};var D={MODE_NUMBER:1,MODE_ALPHA_NUM:2,MODE_8BIT_BYTE:4,MODE_KANJI:8},O={L:1,M:0,Q:3,H:2},L={PATTERN000:0,PATTERN001:1,PATTERN010:2,PATTERN011:3,PATTERN100:4,PATTERN101:5,PATTERN110:6,PATTERN111:7},k=(function(){var x=[[],[6,18],[6,22],[6,26],[6,30],[6,34],[6,22,38],[6,24,42],[6,26,46],[6,28,50],[6,30,54],[6,32,58],[6,34,62],[6,26,46,66],[6,26,48,70],[6,26,50,74],[6,30,54,78],[6,30,56,82],[6,30,58,86],[6,34,62,90],[6,28,50,72,94],[6,26,50,74,98],[6,30,54,78,102],[6,28,54,80,106],[6,32,58,84,110],[6,30,58,86,114],[6,34,62,90,118],[6,26,50,74,98,122],[6,30,54,78,102,126],[6,26,52,78,104,130],[6,30,56,82,108,134],[6,34,60,86,112,138],[6,30,58,86,114,142],[6,34,62,90,118,146],[6,30,54,78,102,126,150],[6,24,50,76,102,128,154],[6,28,54,80,106,132,158],[6,32,58,84,110,136,162],[6,26,54,82,110,138,166],[6,30,58,86,114,142,170]],w=1335,g=7973,l=21522,n={},s=function(t){for(var r=0;t!=0;)r+=1,t>>>=1;return r};return n.getBCHTypeInfo=function(t){for(var r=t<<10;s(r)-s(w)>=0;)r^=w<<s(r)-s(w);return(t<<10|r)^l},n.getBCHTypeNumber=function(t){for(var r=t<<12;s(r)-s(g)>=0;)r^=g<<s(r)-s(g);return t<<12|r},n.getPatternPosition=function(t){return x[t-1]},n.getMaskFunction=function(t){switch(t){case L.PATTERN000:return function(r,h){return(r+h)%2==0};case L.PATTERN001:return function(r,h){return r%2==0};case L.PATTERN010:return function(r,h){return h%3==0};case L.PATTERN011:return function(r,h){return(r+h)%3==0};case L.PATTERN100:return function(r,h){return(Math.floor(r/2)+Math.floor(h/3))%2==0};case L.PATTERN101:return function(r,h){return r*h%2+r*h%3==0};case L.PATTERN110:return function(r,h){return(r*h%2+r*h%3)%2==0};case L.PATTERN111:return function(r,h){return(r*h%3+(r+h)%2)%2==0};default:throw"bad maskPattern:"+t}},n.getErrorCorrectPolynomial=function(t){for(var r=K([1],0),h=0;h<t;h+=1)r=r.multiply(K([1,M.gexp(h)],0));return r},n.getLengthInBits=function(t,r){if(1<=r&&r<10)switch(t){case D.MODE_NUMBER:return 10;case D.MODE_ALPHA_NUM:return 9;case D.MODE_8BIT_BYTE:return 8;case D.MODE_KANJI:return 8;default:throw"mode:"+t}else if(r<27)switch(t){case D.MODE_NUMBER:return 12;case D.MODE_ALPHA_NUM:return 11;case D.MODE_8BIT_BYTE:return 16;case D.MODE_KANJI:return 10;default:throw"mode:"+t}else if(r<41)switch(t){case D.MODE_NUMBER:return 14;case D.MODE_ALPHA_NUM:return 13;case D.MODE_8BIT_BYTE:return 16;case D.MODE_KANJI:return 12;default:throw"mode:"+t}else throw"type:"+r},n.getLostPoint=function(t){for(var r=t.getModuleCount(),h=0,i=0;i<r;i+=1)for(var v=0;v<r;v+=1){for(var _=0,B=t.isDark(i,v),y=-1;y<=1;y+=1)if(!(i+y<0||r<=i+y))for(var T=-1;T<=1;T+=1)v+T<0||r<=v+T||y==0&&T==0||B==t.isDark(i+y,v+T)&&(_+=1);_>5&&(h+=3+_-5)}for(var i=0;i<r-1;i+=1)for(var v=0;v<r-1;v+=1){var E=0;t.isDark(i,v)&&(E+=1),t.isDark(i+1,v)&&(E+=1),t.isDark(i,v+1)&&(E+=1),t.isDark(i+1,v+1)&&(E+=1),(E==0||E==4)&&(h+=3)}for(var i=0;i<r;i+=1)for(var v=0;v<r-6;v+=1)t.isDark(i,v)&&!t.isDark(i,v+1)&&t.isDark(i,v+2)&&t.isDark(i,v+3)&&t.isDark(i,v+4)&&!t.isDark(i,v+5)&&t.isDark(i,v+6)&&(h+=40);for(var v=0;v<r;v+=1)for(var i=0;i<r-6;i+=1)t.isDark(i,v)&&!t.isDark(i+1,v)&&t.isDark(i+2,v)&&t.isDark(i+3,v)&&t.isDark(i+4,v)&&!t.isDark(i+5,v)&&t.isDark(i+6,v)&&(h+=40);for(var N=0,v=0;v<r;v+=1)for(var i=0;i<r;i+=1)t.isDark(i,v)&&(N+=1);var m=Math.abs(100*N/r/r-50)/5;return h+=m*10,h},n})(),M=(function(){for(var x=new Array(256),w=new Array(256),g=0;g<8;g+=1)x[g]=1<<g;for(var g=8;g<256;g+=1)x[g]=x[g-4]^x[g-5]^x[g-6]^x[g-8];for(var g=0;g<255;g+=1)w[x[g]]=g;var l={};return l.glog=function(n){if(n<1)throw"glog("+n+")";return w[n]},l.gexp=function(n){for(;n<0;)n+=255;for(;n>=256;)n-=255;return x[n]},l})();function K(x,w){if(typeof x.length>"u")throw x.length+"/"+w;var g=(function(){for(var n=0;n<x.length&&x[n]==0;)n+=1;for(var s=new Array(x.length-n+w),t=0;t<x.length-n;t+=1)s[t]=x[t+n];return s})(),l={};return l.getAt=function(n){return g[n]},l.getLength=function(){return g.length},l.multiply=function(n){for(var s=new Array(l.getLength()+n.getLength()-1),t=0;t<l.getLength();t+=1)for(var r=0;r<n.getLength();r+=1)s[t+r]^=M.gexp(M.glog(l.getAt(t))+M.glog(n.getAt(r)));return K(s,0)},l.mod=function(n){if(l.getLength()-n.getLength()<0)return l;for(var s=M.glog(l.getAt(0))-M.glog(n.getAt(0)),t=new Array(l.getLength()),r=0;r<l.getLength();r+=1)t[r]=l.getAt(r);for(var r=0;r<n.getLength();r+=1)t[r]^=M.gexp(M.glog(n.getAt(r))+s);return K(t,0).mod(n)},l}var Y=(function(){var x=[[1,26,19],[1,26,16],[1,26,13],[1,26,9],[1,44,34],[1,44,28],[1,44,22],[1,44,16],[1,70,55],[1,70,44],[2,35,17],[2,35,13],[1,100,80],[2,50,32],[2,50,24],[4,25,9],[1,134,108],[2,67,43],[2,33,15,2,34,16],[2,33,11,2,34,12],[2,86,68],[4,43,27],[4,43,19],[4,43,15],[2,98,78],[4,49,31],[2,32,14,4,33,15],[4,39,13,1,40,14],[2,121,97],[2,60,38,2,61,39],[4,40,18,2,41,19],[4,40,14,2,41,15],[2,146,116],[3,58,36,2,59,37],[4,36,16,4,37,17],[4,36,12,4,37,13],[2,86,68,2,87,69],[4,69,43,1,70,44],[6,43,19,2,44,20],[6,43,15,2,44,16],[4,101,81],[1,80,50,4,81,51],[4,50,22,4,51,23],[3,36,12,8,37,13],[2,116,92,2,117,93],[6,58,36,2,59,37],[4,46,20,6,47,21],[7,42,14,4,43,15],[4,133,107],[8,59,37,1,60,38],[8,44,20,4,45,21],[12,33,11,4,34,12],[3,145,115,1,146,116],[4,64,40,5,65,41],[11,36,16,5,37,17],[11,36,12,5,37,13],[5,109,87,1,110,88],[5,65,41,5,66,42],[5,54,24,7,55,25],[11,36,12,7,37,13],[5,122,98,1,123,99],[7,73,45,3,74,46],[15,43,19,2,44,20],[3,45,15,13,46,16],[1,135,107,5,136,108],[10,74,46,1,75,47],[1,50,22,15,51,23],[2,42,14,17,43,15],[5,150,120,1,151,121],[9,69,43,4,70,44],[17,50,22,1,51,23],[2,42,14,19,43,15],[3,141,113,4,142,114],[3,70,44,11,71,45],[17,47,21,4,48,22],[9,39,13,16,40,14],[3,135,107,5,136,108],[3,67,41,13,68,42],[15,54,24,5,55,25],[15,43,15,10,44,16],[4,144,116,4,145,117],[17,68,42],[17,50,22,6,51,23],[19,46,16,6,47,17],[2,139,111,7,140,112],[17,74,46],[7,54,24,16,55,25],[34,37,13],[4,151,121,5,152,122],[4,75,47,14,76,48],[11,54,24,14,55,25],[16,45,15,14,46,16],[6,147,117,4,148,118],[6,73,45,14,74,46],[11,54,24,16,55,25],[30,46,16,2,47,17],[8,132,106,4,133,107],[8,75,47,13,76,48],[7,54,24,22,55,25],[22,45,15,13,46,16],[10,142,114,2,143,115],[19,74,46,4,75,47],[28,50,22,6,51,23],[33,46,16,4,47,17],[8,152,122,4,153,123],[22,73,45,3,74,46],[8,53,23,26,54,24],[12,45,15,28,46,16],[3,147,117,10,148,118],[3,73,45,23,74,46],[4,54,24,31,55,25],[11,45,15,31,46,16],[7,146,116,7,147,117],[21,73,45,7,74,46],[1,53,23,37,54,24],[19,45,15,26,46,16],[5,145,115,10,146,116],[19,75,47,10,76,48],[15,54,24,25,55,25],[23,45,15,25,46,16],[13,145,115,3,146,116],[2,74,46,29,75,47],[42,54,24,1,55,25],[23,45,15,28,46,16],[17,145,115],[10,74,46,23,75,47],[10,54,24,35,55,25],[19,45,15,35,46,16],[17,145,115,1,146,116],[14,74,46,21,75,47],[29,54,24,19,55,25],[11,45,15,46,46,16],[13,145,115,6,146,116],[14,74,46,23,75,47],[44,54,24,7,55,25],[59,46,16,1,47,17],[12,151,121,7,152,122],[12,75,47,26,76,48],[39,54,24,14,55,25],[22,45,15,41,46,16],[6,151,121,14,152,122],[6,75,47,34,76,48],[46,54,24,10,55,25],[2,45,15,64,46,16],[17,152,122,4,153,123],[29,74,46,14,75,47],[49,54,24,10,55,25],[24,45,15,46,46,16],[4,152,122,18,153,123],[13,74,46,32,75,47],[48,54,24,14,55,25],[42,45,15,32,46,16],[20,147,117,4,148,118],[40,75,47,7,76,48],[43,54,24,22,55,25],[10,45,15,67,46,16],[19,148,118,6,149,119],[18,75,47,31,76,48],[34,54,24,34,55,25],[20,45,15,61,46,16]],w=function(n,s){var t={};return t.totalCount=n,t.dataCount=s,t},g={},l=function(n,s){switch(s){case O.L:return x[(n-1)*4+0];case O.M:return x[(n-1)*4+1];case O.Q:return x[(n-1)*4+2];case O.H:return x[(n-1)*4+3];default:return}};return g.getRSBlocks=function(n,s){var t=l(n,s);if(typeof t>"u")throw"bad rs block @ typeNumber:"+n+"/errorCorrectionLevel:"+s;for(var r=t.length/3,h=[],i=0;i<r;i+=1)for(var v=t[i*3+0],_=t[i*3+1],B=t[i*3+2],y=0;y<v;y+=1)h.push(w(_,B));return h},g})(),G=function(){var x=[],w=0,g={};return g.getBuffer=function(){return x},g.getAt=function(l){var n=Math.floor(l/8);return(x[n]>>>7-l%8&1)==1},g.put=function(l,n){for(var s=0;s<n;s+=1)g.putBit((l>>>n-s-1&1)==1)},g.getLengthInBits=function(){return w},g.putBit=function(l){var n=Math.floor(w/8);x.length<=n&&x.push(0),l&&(x[n]|=128>>>w%8),w+=1},g},$=function(x){var w=D.MODE_NUMBER,g=x,l={};l.getMode=function(){return w},l.getLength=function(t){return g.length},l.write=function(t){for(var r=g,h=0;h+2<r.length;)t.put(n(r.substring(h,h+3)),10),h+=3;h<r.length&&(r.length-h==1?t.put(n(r.substring(h,h+1)),4):r.length-h==2&&t.put(n(r.substring(h,h+2)),7))};var n=function(t){for(var r=0,h=0;h<t.length;h+=1)r=r*10+s(t.charAt(h));return r},s=function(t){if("0"<=t&&t<="9")return t.charCodeAt(0)-48;throw"illegal char :"+t};return l},W=function(x){var w=D.MODE_ALPHA_NUM,g=x,l={};l.getMode=function(){return w},l.getLength=function(s){return g.length},l.write=function(s){for(var t=g,r=0;r+1<t.length;)s.put(n(t.charAt(r))*45+n(t.charAt(r+1)),11),r+=2;r<t.length&&s.put(n(t.charAt(r)),6)};var n=function(s){if("0"<=s&&s<="9")return s.charCodeAt(0)-48;if("A"<=s&&s<="Z")return s.charCodeAt(0)-65+10;switch(s){case" ":return 36;case"$":return 37;case"%":return 38;case"*":return 39;case"+":return 40;case"-":return 41;case".":return 42;case"/":return 43;case":":return 44;default:throw"illegal char :"+s}};return l},V=function(x){var w=D.MODE_8BIT_BYTE,g=x,l=P.stringToBytes(x),n={};return n.getMode=function(){return w},n.getLength=function(s){return l.length},n.write=function(s){for(var t=0;t<l.length;t+=1)s.put(l[t],8)},n},q=function(x){var w=D.MODE_KANJI,g=x,l=P.stringToBytesFuncs.SJIS;if(!l)throw"sjis not supported.";(function(t,r){var h=l(t);if(h.length!=2||(h[0]<<8|h[1])!=r)throw"sjis not supported."})("\u53CB",38726);var n=l(x),s={};return s.getMode=function(){return w},s.getLength=function(t){return~~(n.length/2)},s.write=function(t){for(var r=n,h=0;h+1<r.length;){var i=(255&r[h])<<8|255&r[h+1];if(33088<=i&&i<=40956)i-=33088;else if(57408<=i&&i<=60351)i-=49472;else throw"illegal char at "+(h+1)+"/"+i;i=(i>>>8&255)*192+(i&255),t.put(i,13),h+=2}if(h<r.length)throw"illegal char at "+(h+1)},s},j=function(){var x=[],w={};return w.writeByte=function(g){x.push(g&255)},w.writeShort=function(g){w.writeByte(g),w.writeByte(g>>>8)},w.writeBytes=function(g,l,n){l=l||0,n=n||g.length;for(var s=0;s<n;s+=1)w.writeByte(g[s+l])},w.writeString=function(g){for(var l=0;l<g.length;l+=1)w.writeByte(g.charCodeAt(l))},w.toByteArray=function(){return x},w.toString=function(){var g="";g+="[";for(var l=0;l<x.length;l+=1)l>0&&(g+=","),g+=x[l];return g+="]",g},w},z=function(){var x=0,w=0,g=0,l="",n={},s=function(r){l+=String.fromCharCode(t(r&63))},t=function(r){if(!(r<0)){if(r<26)return 65+r;if(r<52)return 97+(r-26);if(r<62)return 48+(r-52);if(r==62)return 43;if(r==63)return 47}throw"n:"+r};return n.writeByte=function(r){for(x=x<<8|r&255,w+=8,g+=1;w>=6;)s(x>>>w-6),w-=6},n.flush=function(){if(w>0&&(s(x<<6-w),x=0,w=0),g%3!=0)for(var r=3-g%3,h=0;h<r;h+=1)l+="="},n.toString=function(){return l},n},rr=function(x){var w=x,g=0,l=0,n=0,s={};s.read=function(){for(;n<8;){if(g>=w.length){if(n==0)return-1;throw"unexpected end of file./"+n}var r=w.charAt(g);if(g+=1,r=="=")return n=0,-1;if(r.match(/^\s$/))continue;l=l<<6|t(r.charCodeAt(0)),n+=6}var h=l>>>n-8&255;return n-=8,h};var t=function(r){if(65<=r&&r<=90)return r-65;if(97<=r&&r<=122)return r-97+26;if(48<=r&&r<=57)return r-48+52;if(r==43)return 62;if(r==47)return 63;throw"c:"+r};return s},tr=function(x,w){var g=x,l=w,n=new Array(x*w),s={};s.setPixel=function(i,v,_){n[v*g+i]=_},s.write=function(i){i.writeString("GIF87a"),i.writeShort(g),i.writeShort(l),i.writeByte(128),i.writeByte(0),i.writeByte(0),i.writeByte(0),i.writeByte(0),i.writeByte(0),i.writeByte(255),i.writeByte(255),i.writeByte(255),i.writeString(","),i.writeShort(0),i.writeShort(0),i.writeShort(g),i.writeShort(l),i.writeByte(0);var v=2,_=r(v);i.writeByte(v);for(var B=0;_.length-B>255;)i.writeByte(255),i.writeBytes(_,B,255),B+=255;i.writeByte(_.length-B),i.writeBytes(_,B,_.length-B),i.writeByte(0),i.writeString(";")};var t=function(i){var v=i,_=0,B=0,y={};return y.write=function(T,E){if(T>>>E)throw"length over";for(;_+E>=8;)v.writeByte(255&(T<<_|B)),E-=8-_,T>>>=8-_,B=0,_=0;B=T<<_|B,_=_+E},y.flush=function(){_>0&&v.writeByte(B)},y},r=function(i){for(var v=1<<i,_=(1<<i)+1,B=i+1,y=h(),T=0;T<v;T+=1)y.add(String.fromCharCode(T));y.add(String.fromCharCode(v)),y.add(String.fromCharCode(_));var E=j(),N=t(E);N.write(v,B);var m=0,U=String.fromCharCode(n[m]);for(m+=1;m<n.length;){var H=String.fromCharCode(n[m]);m+=1,y.contains(U+H)?U=U+H:(N.write(y.indexOf(U),B),y.size()<4095&&(y.size()==1<<B&&(B+=1),y.add(U+H)),U=H)}return N.write(y.indexOf(U),B),N.write(_,B),N.flush(),E.toByteArray()},h=function(){var i={},v=0,_={};return _.add=function(B){if(_.contains(B))throw"dup key:"+B;i[B]=v,v+=1},_.size=function(){return v},_.indexOf=function(B){return i[B]},_.contains=function(B){return typeof i[B]<"u"},_};return s},er=function(x,w,g){for(var l=tr(x,w),n=0;n<w;n+=1)for(var s=0;s<x;s+=1)l.setPixel(s,n,g(s,n));var t=j();l.write(t);for(var r=z(),h=t.toByteArray(),i=0;i<h.length;i+=1)r.writeByte(h[i]);return r.flush(),"data:image/gif;base64,"+r};return P})();(function(){qrcode.stringToBytesFuncs["UTF-8"]=function(P){function D(O){for(var L=[],k=0;k<O.length;k++){var M=O.charCodeAt(k);M<128?L.push(M):M<2048?L.push(192|M>>6,128|M&63):M<55296||M>=57344?L.push(224|M>>12,128|M>>6&63,128|M&63):(k++,M=65536+((M&1023)<<10|O.charCodeAt(k)&1023),L.push(240|M>>18,128|M>>12&63,128|M>>6&63,128|M&63))}return L}return D(P)}})(),(function(P){typeof define=="function"&&define.amd?define([],P):typeof exports=="object"&&(module.exports=P())})(function(){return qrcode});
+ const FUTURE_STORE = "uaetime.future.v1";
     const DEFAULT_FUTURE = { mobility: "rail", nature: "green", culture: "open" };
     const FUTURE_LABELS = {
       mobility: { rail: "Rail + walk", air: "Air + sea", streets: "Shared streets" },
@@ -10819,7 +11155,318 @@
       });
     }
 
-    renderFuture(false);
+    const downloadButton = document.getElementById("futureDownload");
+ const shareButton = document.getElementById("futureShare");
+ const CARD_SITE = "https://uae-time-2071.vercel.app";
+ const CARD_CREDIT = "Maaz, Steve, Ilan, Akshay, Joash / Class 6A";
+ const CARD = {
+   ink: "#123d2e",
+   cream: "#fbf7e7",
+   sun: "#ffd23f",
+   coral: "#e8553e",
+   faded: "#5f7c6f",
+   mint: "#d9f2e6"
+ };
+ let cardBlob = null;
+ let cardKey = "";
+ let cardPromise = null;
+
+ const rounded = (ctx, x, y, w, h, r) => {
+   const rr = Math.min(r, w / 2, h / 2);
+   ctx.beginPath();
+   ctx.moveTo(x + rr, y);
+   ctx.lineTo(x + w - rr, y);
+   ctx.quadraticCurveTo(x + w, y, x + w, y + rr);
+   ctx.lineTo(x + w, y + h - rr);
+   ctx.quadraticCurveTo(x + w, y + h, x + w - rr, y + h);
+   ctx.lineTo(x + rr, y + h);
+   ctx.quadraticCurveTo(x, y + h, x, y + h - rr);
+   ctx.lineTo(x, y + rr);
+   ctx.quadraticCurveTo(x, y, x + rr, y);
+   ctx.closePath();
+ };
+
+ const wrapCanvasText = (ctx, text, maxWidth) => {
+   const words = text.split(/\s+/);
+   const lines = [];
+   let current = "";
+   words.forEach((word) => {
+     const next = current ? current + " " + word : word;
+     if (ctx.measureText(next).width > maxWidth && current) {
+       lines.push(current);
+       current = word;
+     } else {
+       current = next;
+     }
+   });
+   if (current) lines.push(current);
+   return lines;
+ };
+
+ const drawCard = async () => {
+   if (document.fonts && document.fonts.ready) {
+     try { await document.fonts.ready; } catch (error) { /* fall back to system type */ }
+   }
+   const canvas = document.createElement("canvas");
+   canvas.width = 1080;
+   canvas.height = 1350;
+   const ctx = canvas.getContext("2d");
+   if (!ctx) throw new Error("Canvas is unavailable");
+
+   ctx.fillStyle = CARD.cream;
+   ctx.fillRect(0, 0, 1080, 1350);
+
+   ctx.save();
+   rounded(ctx, 26, 26, 1028, 1298, 28);
+   ctx.clip();
+
+   /* A rising sun, held inside the card like a stamp. */
+   ctx.fillStyle = CARD.sun;
+   ctx.beginPath();
+   ctx.arc(893, 330, 244, 0, Math.PI * 2);
+   ctx.fill();
+   ctx.strokeStyle = "rgba(18, 61, 46, 0.28)";
+   ctx.lineWidth = 2;
+   [286, 342].forEach((radius) => {
+     ctx.beginPath();
+     ctx.arc(893, 330, radius, 0, Math.PI * 2);
+     ctx.stroke();
+   });
+   ctx.fillStyle = "rgba(18, 61, 46, 0.12)";
+   for (let i = 0; i < 6; i += 1) {
+     ctx.beginPath();
+     ctx.arc(948 + (i % 3) * 34, 120 + Math.floor(i / 3) * 34, 3, 0, Math.PI * 2);
+     ctx.fill();
+   }
+   ctx.restore();
+
+   ctx.strokeStyle = CARD.ink;
+   ctx.lineWidth = 4;
+   rounded(ctx, 26, 26, 1028, 1298, 28);
+   ctx.stroke();
+
+   ctx.fillStyle = CARD.ink;
+   ctx.font = '600 19px "DM Mono", monospace';
+   ctx.textBaseline = "alphabetic";
+   ctx.fillText("UAE / TIME", 76, 94);
+   ctx.textAlign = "right";
+   ctx.fillText("HORIZON CARD / 2071", 1004, 94);
+   ctx.textAlign = "left";
+   ctx.strokeStyle = "rgba(18, 61, 46, 0.35)";
+   ctx.lineWidth = 1.5;
+   ctx.beginPath();
+   ctx.moveTo(76, 116);
+   ctx.lineTo(1004, 116);
+   ctx.stroke();
+
+   ctx.fillStyle = CARD.ink;
+   ctx.font = '700 23px "DM Mono", monospace';
+   ctx.fillText("MY HORIZON / 2071", 76, 196);
+
+   ctx.font = '400 216px "Fraunces", Georgia, serif';
+   ctx.fillText("2071", 64, 408);
+
+   ctx.font = '600 18px "DM Mono", monospace';
+   ctx.fillText("THE UAE I WANT TO LIVE IN", 78, 464);
+
+   ctx.strokeStyle = CARD.coral;
+   ctx.lineWidth = 5;
+   ctx.beginPath();
+   ctx.moveTo(78, 492);
+   ctx.lineTo(226, 492);
+   ctx.stroke();
+
+   const quote = sentence();
+   ctx.fillStyle = CARD.ink;
+   ctx.font = '500 44px "Fraunces", Georgia, serif';
+   const quoteLines = wrapCanvasText(ctx, quote, 850);
+   let quoteY = 568;
+   quoteLines.forEach((textLine) => {
+     ctx.fillText(textLine, 78, quoteY);
+     quoteY += 56;
+   });
+
+   const pillY = Math.max(790, quoteY + 30);
+   const pillText = shortLabel().toUpperCase();
+   ctx.font = '600 19px "DM Mono", monospace';
+   const pillWidth = ctx.measureText(pillText).width + 48;
+   ctx.strokeStyle = "rgba(18, 61, 46, 0.42)";
+   ctx.lineWidth = 1.5;
+   rounded(ctx, 78, pillY, pillWidth, 45, 22.5);
+   ctx.stroke();
+   ctx.fillStyle = CARD.ink;
+   ctx.fillText(pillText, 102, pillY + 29);
+
+   ctx.fillStyle = CARD.coral;
+   ctx.font = '700 15px "DM Mono", monospace';
+   ctx.fillText("SPECULATIVE / NOT A FORECAST", 78, pillY + 82);
+
+   ctx.strokeStyle = "rgba(18, 61, 46, 0.35)";
+   ctx.lineWidth = 1.5;
+   ctx.beginPath();
+   ctx.moveTo(76, 994);
+   ctx.lineTo(1004, 994);
+   ctx.stroke();
+
+   ctx.fillStyle = CARD.ink;
+   ctx.font = '600 16px "DM Mono", monospace';
+   ctx.fillText("BUILT BY CLASS 6A / UAE TIME", 76, 1035);
+   ctx.font = '500 30px "DM Sans", system-ui, sans-serif';
+   ctx.fillText("Maaz, Steve, Ilan,", 76, 1080);
+   ctx.fillText("Akshay, Joash", 76, 1118);
+   ctx.fillStyle = CARD.faded;
+   ctx.font = '400 18px "DM Mono", monospace';
+   ctx.fillText(CARD_SITE.replace("https://", ""), 76, 1162);
+   ctx.font = 'italic 400 19px "Fraunces", Georgia, serif';
+   ctx.fillText("Nine years of history. One shared horizon.", 76, 1204);
+
+   /* QR code: the card can travel without a caption. */
+   const qrX = 760;
+   const qrY = 1012;
+   const qrBox = 244;
+   const qrPad = 17;
+   const qrInner = qrBox - qrPad * 2;
+   ctx.fillStyle = "#ffffff";
+   rounded(ctx, qrX, qrY, qrBox, qrBox, 15);
+   ctx.fill();
+   try {
+     const qr = qrcode(0, "M");
+     qr.addData(CARD_SITE);
+     qr.make();
+     const count = qr.getModuleCount();
+     const quiet = 4;
+     const cell = qrInner / (count + quiet * 2);
+     ctx.fillStyle = "#123d2e";
+     for (let row = 0; row < count; row += 1) {
+       for (let col = 0; col < count; col += 1) {
+         if (qr.isDark(row, col)) {
+           ctx.fillRect(qrX + qrPad + (col + quiet) * cell, qrY + qrPad + (row + quiet) * cell, Math.ceil(cell), Math.ceil(cell));
+         }
+       }
+     }
+   } catch (error) {
+     ctx.fillStyle = CARD.ink;
+     ctx.font = '600 15px "DM Mono", monospace';
+     ctx.textAlign = "center";
+     ctx.fillText("uae-time-2071.vercel.app", qrX + qrBox / 2, qrY + qrBox / 2);
+     ctx.textAlign = "left";
+   }
+   ctx.fillStyle = CARD.ink;
+   ctx.font = '600 14px "DM Mono", monospace';
+   ctx.textAlign = "center";
+   ctx.fillText("SCAN / BUILD YOUR 2071", qrX + qrBox / 2, 1288);
+   ctx.textAlign = "left";
+
+   ctx.fillStyle = CARD.faded;
+   ctx.font = '400 13px "DM Mono", monospace';
+   ctx.fillText("SOURCES / UAE-TIME-2071.VERCEL.APP", 76, 1272);
+
+   return new Promise((resolve, reject) => {
+     canvas.toBlob((blob) => {
+       if (blob) resolve(blob);
+       else reject(new Error("PNG export failed"));
+     }, "image/png");
+   });
+ };
+
+ const getCardBlob = () => {
+   const key = JSON.stringify(state);
+   if (cardBlob && cardKey === key) return Promise.resolve(cardBlob);
+   if (cardPromise && cardKey === key) return cardPromise;
+   cardKey = key;
+   cardPromise = drawCard()
+     .then((blob) => { cardBlob = blob; return blob; })
+     .finally(() => { cardPromise = null; });
+   return cardPromise;
+ };
+
+ const downloadBlob = (blob) => {
+   const url = URL.createObjectURL(blob);
+   const link = document.createElement("a");
+   link.href = url;
+   link.download = "my-2071-class-6a-" + state.mobility + "-" + state.nature + "-" + state.culture + ".png";
+   document.body.appendChild(link);
+   link.click();
+   link.remove();
+   window.setTimeout(() => URL.revokeObjectURL(url), 5000);
+ };
+
+ if (downloadButton) {
+   downloadButton.addEventListener("click", async () => {
+     const label = downloadButton.textContent;
+     downloadButton.disabled = true;
+     downloadButton.setAttribute("aria-busy", "true");
+     downloadButton.textContent = "Drawing…";
+     setStatus("Drawing your horizon card…");
+     try {
+       const blob = await getCardBlob();
+       downloadBlob(blob);
+       setStatus("Card downloaded. Print it, post it, or keep it as a receipt from 2071.", 6200);
+     } catch (error) {
+       setStatus("The card could not be drawn here. Try a larger screen or another browser.", 5200);
+     } finally {
+       downloadButton.disabled = false;
+       downloadButton.removeAttribute("aria-busy");
+       downloadButton.textContent = label;
+     }
+   });
+ }
+
+ if (shareButton) {
+   shareButton.addEventListener("click", async () => {
+     const label = shareButton.textContent;
+     shareButton.disabled = true;
+     shareButton.setAttribute("aria-busy", "true");
+     shareButton.textContent = "Preparing…";
+     setStatus("Preparing your card…");
+     try {
+       const blob = await getCardBlob();
+       const file = new File([blob], "my-2071-class-6a.png", { type: "image/png" });
+       let canShareFile = false;
+       if (typeof navigator.share === "function" && typeof navigator.canShare === "function") {
+         try { canShareFile = navigator.canShare({ files: [file] }); } catch (error) { canShareFile = false; }
+       }
+       if (canShareFile) {
+         try {
+           await navigator.share({
+             files: [file],
+             title: "My 2071 — Class 6A",
+             text: copyText() + "\n" + CARD_SITE
+           });
+           setStatus("Shared. Your horizon is out in the world.", 4800);
+         } catch (error) {
+           if (error && error.name === "AbortError") {
+             setStatus("Share cancelled — the card is still yours.", 3200);
+           } else {
+             downloadBlob(blob);
+             setStatus("Sharing was unavailable, so the card downloaded instead.", 5200);
+           }
+         }
+       } else {
+         downloadBlob(blob);
+         let copied = false;
+         try {
+           if (navigator.clipboard && window.isSecureContext) {
+             await navigator.clipboard.writeText(CARD_SITE);
+             copied = true;
+           }
+         } catch (error) { /* the download is still useful without a copied link */ }
+         setStatus(copied ? "Card downloaded and the link copied. Paste it anywhere." : "Card downloaded. The link is " + CARD_SITE + ".", 5600);
+       }
+     } catch (error) {
+       setStatus("Sharing is unavailable in this browser. You can still download the card.", 5200);
+     } finally {
+       shareButton.disabled = false;
+       shareButton.removeAttribute("aria-busy");
+       shareButton.textContent = label;
+     }
+   });
+ }
+
+ /* Warm the card in the background so Share keeps its tap activation. */
+ window.setTimeout(() => { getCardBlob().catch(() => {}); }, 1200);
+
+ renderFuture(false);
   }
 
   /* ==========================================================
@@ -10864,7 +11511,13 @@
       }
     } catch (error) { /* no stored passport yet */ }
 
-    const persistPassport = () => {
+    const PRESENT_MODE = /(?:^|[?&])present=1(?:&|$)/.test(window.location.search);
+ if (PRESENT_MODE) {
+ PASSPORT_YEARS.forEach(({ year }) => visited.add(year));
+ document.documentElement.classList.add("is-presenting");
+ }
+
+ const persistPassport = () => {
       try { window.localStorage.setItem(PASSPORT_STORE, JSON.stringify(Array.from(visited).sort())); } catch (error) { /* no-op */ }
     };
 
