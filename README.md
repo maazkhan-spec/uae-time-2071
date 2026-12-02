@@ -40,6 +40,16 @@ python -m http.server 4180
 
 Then visit http://127.0.0.1:4180. The page is a single self-contained file and works offline once the web fonts have loaded.
 
+## The field guide
+
+Between the timeline and the 2071 horizon, three reference pieces add context without turning the page into a textbook:
+
+- **Between the chapters** — six cards for the moments the nine-year spine leaves out, from the 2016 Ministry of Happiness to the stories that never made headlines. The note on the section separates recorded context from reflective questions.
+- **The country, annotated** — an accurate UAE outline from Natural Earth's 1:50m countries data, with the national passenger network shown as a schematic and markers for ports, energy and oil sites. The map is a reading aid, not a navigation tool.
+- **Every date, in one place** — a searchable, sortable register of every dated moment in the nine chapters, with links back to the chapter and its sources.
+
+The coastline is real; the rail line is deliberately simplified. The register is generated from the same chapter data, so it cannot drift out of sync with the story above.
+
 ## Credits
 
 Made by Maaz, Steve, Ilan, Akshay, and Joash — Class 6A.
