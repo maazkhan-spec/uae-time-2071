@@ -2823,9 +2823,9 @@
 
     .footer-signature__names {
       margin: 0;
-      max-width: 1120px;
-      font-family: var(--display);
-      font-size: clamp(2.45rem, 5.8vw, 4.7rem);
+      max-width: 1180px;
+      font-family: var(--soft-serif) !important;
+      font-size: clamp(2.35rem, 5.1vw, 4.15rem);
       font-weight: 600;
       line-height: 1.02;
       letter-spacing: -0.035em;
@@ -7595,18 +7595,24 @@
 .uae-map__head h2 em { color: #c2410c; font-style: italic; }
 .uae-map__head .mono { margin: 0; color: #c2410c; font-family: var(--mono); font-size: 8px; letter-spacing: 0.1em; text-transform: uppercase; }
 .uae-map__head > p { margin: 0; color: rgba(18, 61, 46, 0.76); font-size: 11.5px; line-height: 1.62; }
-.uae-map__caption { margin: 9px 0 0; color: rgba(18, 61, 46, 0.55); font-family: var(--mono); font-size: 7.5px; line-height: 1.55; letter-spacing: 0.02em; }
+.uae-map__caption { margin: 9px 0 0; color: rgba(18, 61, 46, 0.62); font-family: var(--mono); font-size: 9.5px; line-height: 1.55; letter-spacing: 0.015em; }
 .uae-map__frame { position: relative; overflow: hidden; border: 1px solid rgba(18, 61, 46, 0.18); border-radius: 12px; background: #f4f0dd; }
 .uae-map__grid { position: absolute; inset: 0; background-image: linear-gradient(rgba(18,61,46,.06) 1px, transparent 1px), linear-gradient(90deg, rgba(18,61,46,.06) 1px, transparent 1px); background-size: 28px 28px; pointer-events: none; }
 .uae-map__svg { position: relative; display: block; width: 100%; height: auto; color: #123d2e; }
-.uae-map__svg text { fill: #123d2e; font-family: var(--mono); font-size: 7.5px; font-weight: 500; letter-spacing: 0.08em; }
+.uae-map__svg text { fill: #123d2e; font-family: var(--mono); font-size: 9.5px; font-weight: 500; letter-spacing: 0.07em; }
 .uae-map__rail { stroke: var(--coral-ink, #c2410c); stroke-width: 2.2; stroke-dasharray: 5 5; }
-.uae-map__legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 5px 14px; margin: 12px 0 0; padding: 0; list-style: none; color: rgba(18, 61, 46, 0.8); font-family: var(--mono); font-size: 8.5px; line-height: 1.5; letter-spacing: 0.02em; }
+.uae-map__legend { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 16px; margin: 12px 0 0; padding: 0; list-style: none; color: rgba(18, 61, 46, 0.86); font-family: var(--mono); font-size: 10.5px; line-height: 1.5; letter-spacing: 0.015em; }
 .uae-map__legend li { display: flex; gap: 6px; align-items: flex-start; }
-.uae-map__swatch { flex: 0 0 auto; width: 8px; height: 8px; margin-top: 2px; border-radius: 50%; background: var(--ink, #123d2e); }
+.uae-map__swatch { flex: 0 0 auto; width: 10px; height: 10px; margin-top: 1px; border-radius: 50%; background: var(--ink, #123d2e); }
 .uae-map__swatch--rail { border-radius: 0; background: var(--coral-ink, #c2410c); }
 .uae-map__swatch--power { background: #0e7490; }
 .uae-map__swatch--oil { background: #b45309; }
+.uae-map__swatch--port { background: #6d28d9; }
+.uae-map__nodes .node--city { fill: #123d2e; }
+.uae-map__nodes .node--power { fill: #0e7490; }
+.uae-map__nodes .node--oil { fill: #b45309; }
+.uae-map__nodes .node--port { fill: #6d28d9; }
+.uae-map__label--minor { font-size: 8px; fill: rgba(18, 61, 46, 0.72); }
 .uae-map__legend { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 
 .timeline-events { padding: clamp(46px, 7vw, 86px) clamp(16px, 4vw, 48px); background: #123d2e; color: #fbf9ee; }
@@ -7772,13 +7778,22 @@ color: #123d2e;
 }
 .class-project__spine i {
 font-family: var(--mono);
-font-size: 7px;
+font-size: 9px;
 font-style: normal;
 line-height: 1.25;
-letter-spacing: 0.025em;
+letter-spacing: 0.02em;
 text-transform: uppercase;
-color: rgba(18, 61, 46, 0.64);
+color: rgba(18, 61, 46, 0.72);
 }
+.class-project__spine small {
+font-family: var(--mono);
+font-size: 8px;
+line-height: 1.3;
+letter-spacing: 0.03em;
+text-transform: uppercase;
+color: rgba(18, 61, 46, 0.54);
+}
+.class-project__spine .is-here small { color: rgba(18, 61, 46, 0.7); }
 .class-project__spine .is-here { background: #ffd23f; }
 .class-project__spine .is-here i { color: #123d2e; }
 
@@ -7867,9 +7882,10 @@ border-radius: 20px;
 
 /* presentation-scale details */
 .footer-signature__names {
-font-family: var(--serif) !important;
-font-weight: 600 !important;
-letter-spacing: -0.035em !important;
+font-family: var(--soft-serif) !important;
+font-weight: 500 !important;
+font-style: italic;
+letter-spacing: -0.045em !important;
 }
 .centennial-copy .horizon-label {
 max-width: 42ch;
@@ -7888,9 +7904,9 @@ line-height: 1.6;
 .artifact-note-btn { min-height: 36px; font-size: 10px; letter-spacing: 0.055em; }
 .artifact-note-detail__meta { font-size: 10px; letter-spacing: 0.06em; }
 .artifact-nav { min-height: 38px; font-size: 10px; letter-spacing: 0.08em; }
-.artifact-dot { width: 30px; height: 30px; font-size: 9px; }
+.artifact-dot { width: 32px; height: 32px; font-size: 10px; }
 .artifact-modal__note { font-size: 10px; letter-spacing: 0.035em; }
-.artifact-modal__keys { font-size: 9.5px; }
+.artifact-modal__keys { font-size: 10.5px; }
 
 @media (max-width: 760px) {
 .class-project { grid-template-columns: 1fr; align-items: start; gap: 20px; }
@@ -7981,11 +7997,11 @@ letter-spacing: 0.09em;
 
 /* review pass 4: the dense registers and the long horizon stay readable */
 .timeline-events__count { font-size: 9.5px; }
-.timeline-events__date { font-size: 9.5px; }
-.timeline-events__date span { font-size: 8px; }
+.timeline-events__date { font-size: 10.5px; }
+.timeline-events__date span { font-size: 9px; }
 .timeline-events__copy { font-size: 12px; }
 .timeline-events__copy strong { font-size: 12.5px; }
-.timeline-events__jump { font-size: 8.5px; }
+.timeline-events__jump { font-size: 9.5px; }
 .timeline-events__empty { font-size: 10px; }
 .uae-map__head .mono { font-size: 9px; }
 .uae-map__svg text { font-size: 8.5px; }
@@ -7995,10 +8011,11 @@ letter-spacing: 0.09em;
 .century-marker > span b { font-weight: 600; }
 @media (max-width: 900px) {
 .century-marker--mid[data-century-year="2017"] > span { display: none; }
-.century-marker--mid[data-century-year="2021"] > span { display: block; font-size: 8.5px; }
+.century-marker--mid[data-century-year="2021"] > span { display: block; font-size: 9.5px; color: var(--gold-bright); }
+.century-marker--mid[data-century-year="2021"] > span b { color: var(--gold-bright); }
 }
 @media (max-width: 760px) {
-.timeline-events__copy { font-size: 12.5px; }
+.timeline-events__copy { font-size: 13px; }
 .uae-map__legend { font-size: 9.5px; }
 .uae-map__caption { font-size: 9px; }
 }
@@ -8248,14 +8265,14 @@ letter-spacing: 0.09em;
 <div class="class-project" id="class-project">
 <div class="class-project__head">
 <p class="mono">Class 6A / one project, five formats</p>
-<p><strong>Five routes through the same story.</strong> This timeline is the date spine — the years, sources and 2071 horizon the other four formats build on. They take different angles on the same years: the opening, the people, the evidence and the future.</p>
+<p><strong>One story, five formats.</strong> Each group takes the same 2018–2026 record into a different medium: a short film, a portrait wall, a data story, a physical model — and this interactive website. This timeline is the date spine the other four build on.</p>
 </div>
 <div class="class-project__spine" role="list" aria-label="Five class formats; this site is the fifth">
-<span role="listitem"><b>01</b><i>Opening</i></span>
-<span role="listitem"><b>02</b><i>People</i></span>
-<span role="listitem"><b>03</b><i>Evidence</i></span>
-<span role="listitem"><b>04</b><i>Future</i></span>
-<span role="listitem" class="is-here"><b>05</b><i>This timeline</i></span>
+<span role="listitem"><b>01</b><i>Short film</i><small>opening</small></span>
+<span role="listitem"><b>02</b><i>Portrait wall</i><small>people</small></span>
+<span role="listitem"><b>03</b><i>Data story</i><small>evidence</small></span>
+<span role="listitem"><b>04</b><i>Physical model</i><small>future</small></span>
+<span role="listitem" class="is-here"><b>05</b><i>Interactive web</i><small>this timeline</small></span>
 </div>
 </div>
 </div>
@@ -8755,25 +8772,29 @@ letter-spacing: 0.09em;
 <path d="M491.5 59.7 L498.1 67.8 L499.0 122.8 L500.5 126.7 L497.0 127.3 L493.1 131.5 L488.5 137.9 L482.2 141.2 L477.2 145.0 L472.4 149.7 L468.2 150.7 L462.6 144.7 L458.8 138.7 L459.8 137.4 L462.4 136.9 L463.5 133.8 L461.8 129.3 L458.1 127.6 L453.4 127.4 L448.9 129.5 L444.1 133.5 L441.4 137.8 L441.0 146.4 L442.2 156.2 L442.2 160.9 L439.6 166.8 L438.7 175.4 L440.5 182.1 L442.2 186.1 L442.4 189.5 L437.9 200.2 L441.8 202.2 L454.7 202.9 L458.4 210.2 L461.0 215.1 L460.3 218.1 L451.2 220.3 L439.7 222.7 L431.5 222.0 L416.7 225.3 L408.7 230.3 L411.1 233.4 L413.8 235.8 L415.0 242.5 L412.7 251.9 L408.5 261.1 L403.3 272.4 L397.2 285.6 L389.0 305.3 L381.9 320.8 L381.2 331.9 L381.4 339.2 L380.5 353.8 L373.9 361.8 L372.4 362.0 L364.5 361.0 L361.8 360.7 L354.2 359.8 L342.5 358.4 L327.3 356.5 L309.3 354.3 L289.1 351.8 L267.6 349.2 L245.4 346.5 L223.2 343.8 L201.7 341.2 L181.6 338.7 L163.6 336.5 L148.3 334.6 L136.6 333.2 L129.0 332.3 L126.4 332.0 L118.0 330.9 L113.4 325.5 L107.9 319.0 L102.4 312.4 L97.0 305.9 L91.5 299.4 L86.0 292.8 L80.5 286.3 L75.0 279.8 L69.5 273.2 L64.0 266.7 L58.5 260.1 L53.0 253.6 L47.5 247.1 L42.0 240.5 L36.6 234.0 L31.1 227.5 L25.6 220.9 L21.9 216.5 L19.9 211.6 L19.5 198.7 L19.5 195.9 L23.2 190.6 L25.0 194.4 L29.1 199.4 L36.1 198.2 L39.4 199.0 L41.8 217.0 L46.9 223.3 L53.2 225.9 L74.4 227.3 L87.6 224.9 L113.6 213.2 L127.3 209.0 L165.0 209.7 L195.3 214.6 L242.4 217.5 L251.5 216.7 L276.9 207.3 L292.5 199.0 L301.8 196.7 L307.9 188.7 L312.0 178.2 L315.5 171.4 L320.1 168.2 L324.5 162.4 L327.9 153.0 L336.7 143.5 L371.8 120.5 L392.3 101.0 L394.1 94.7 L405.2 85.2 L414.2 74.9 L455.9 45.4 L464.3 33.2 L469.2 19.5 L469.8 18.6 L473.4 18.0 L478.5 20.1 L479.0 30.3 L477.2 39.9 L477.0 50.1 L476.2 55.7 L480.1 60.2 L486.7 62.2 L489.6 62.0 L491.5 59.7 Z" fill="currentColor" fill-opacity="0.06"/>
 </g>
 <path d="M491.5 59.7 L498.1 67.8 L499.0 122.8 L500.5 126.7 L497.0 127.3 L493.1 131.5 L488.5 137.9 L482.2 141.2 L477.2 145.0 L472.4 149.7 L468.2 150.7 L462.6 144.7 L458.8 138.7 L459.8 137.4 L462.4 136.9 L463.5 133.8 L461.8 129.3 L458.1 127.6 L453.4 127.4 L448.9 129.5 L444.1 133.5 L441.4 137.8 L441.0 146.4 L442.2 156.2 L442.2 160.9 L439.6 166.8 L438.7 175.4 L440.5 182.1 L442.2 186.1 L442.4 189.5 L437.9 200.2 L441.8 202.2 L454.7 202.9 L458.4 210.2 L461.0 215.1 L460.3 218.1 L451.2 220.3 L439.7 222.7 L431.5 222.0 L416.7 225.3 L408.7 230.3 L411.1 233.4 L413.8 235.8 L415.0 242.5 L412.7 251.9 L408.5 261.1 L403.3 272.4 L397.2 285.6 L389.0 305.3 L381.9 320.8 L381.2 331.9 L381.4 339.2 L380.5 353.8 L373.9 361.8 L372.4 362.0 L364.5 361.0 L361.8 360.7 L354.2 359.8 L342.5 358.4 L327.3 356.5 L309.3 354.3 L289.1 351.8 L267.6 349.2 L245.4 346.5 L223.2 343.8 L201.7 341.2 L181.6 338.7 L163.6 336.5 L148.3 334.6 L136.6 333.2 L129.0 332.3 L126.4 332.0 L118.0 330.9 L113.4 325.5 L107.9 319.0 L102.4 312.4 L97.0 305.9 L91.5 299.4 L86.0 292.8 L80.5 286.3 L75.0 279.8 L69.5 273.2 L64.0 266.7 L58.5 260.1 L53.0 253.6 L47.5 247.1 L42.0 240.5 L36.6 234.0 L31.1 227.5 L25.6 220.9 L21.9 216.5 L19.9 211.6 L19.5 198.7 L19.5 195.9 L23.2 190.6 L25.0 194.4 L29.1 199.4 L36.1 198.2 L39.4 199.0 L41.8 217.0 L46.9 223.3 L53.2 225.9 L74.4 227.3 L87.6 224.9 L113.6 213.2 L127.3 209.0 L165.0 209.7 L195.3 214.6 L242.4 217.5 L251.5 216.7 L276.9 207.3 L292.5 199.0 L301.8 196.7 L307.9 188.7 L312.0 178.2 L315.5 171.4 L320.1 168.2 L324.5 162.4 L327.9 153.0 L336.7 143.5 L371.8 120.5 L392.3 101.0 L394.1 94.7 L405.2 85.2 L414.2 74.9 L455.9 45.4 L464.3 33.2 L469.2 19.5 L469.8 18.6 L473.4 18.0 L478.5 20.1 L479.0 30.3 L477.2 39.9 L477.0 50.1 L476.2 55.7 L480.1 60.2 L486.7 62.2 L489.6 62.0 L491.5 59.7 Z" stroke="currentColor" stroke-opacity="0.85" stroke-width="1.6" stroke-linejoin="round"/>
-<path class="uae-map__rail" d="M299 179 L389 104 L456 46 L495 113"/>
+<path class="uae-map__rail" d="M87 229 L135 213 L227 209 L299 179 L327 145 L365 125 L389 104 L401 91 L413 84 L417 69 L456 46 L470 62 L480 84 L495 113"/>
 <path d="M495 113 L505 184" stroke="currentColor" stroke-opacity="0.4" stroke-dasharray="2 3"/>
 <g class="uae-map__net" stroke="currentColor" stroke-opacity="0.45" stroke-dasharray="2 4">
 <path d="M299 179 L239 311M299 179 L437 204M299 179 L227 209"/>
 </g>
 <g class="uae-map__nodes" fill="currentColor">
-<circle cx="299" cy="179" r="4.5"/><circle cx="389" cy="104" r="4"/>
-<circle cx="401" cy="91" r="2.4"/><circle cx="413" cy="84" r="2.2"/><circle cx="417" cy="69" r="2.2"/><circle cx="456" cy="46" r="2.8"/><circle cx="495" cy="113" r="2.4"/>
-<circle cx="437" cy="204" r="2.8"/><circle cx="327" cy="145" r="2.8"/><circle cx="365" cy="125" r="2.8"/>
-<circle cx="87" cy="229" r="2.8"/><circle cx="227" cy="209" r="2.8"/><circle cx="239" cy="311" r="2.8"/><circle cx="135" cy="213" r="2.8"/>
+<circle class="node--city" cx="299" cy="179" r="4.5"/><circle class="node--city" cx="389" cy="104" r="4"/>
+<circle class="node--city" cx="401" cy="91" r="2.4"/><circle class="node--city" cx="413" cy="84" r="2.2"/><circle class="node--city" cx="417" cy="69" r="2.2"/><circle class="node--city" cx="456" cy="46" r="2.8"/><circle class="node--city" cx="495" cy="113" r="2.4"/>
+<circle class="node--city" cx="437" cy="204" r="2.8"/>
+<circle class="node--port" cx="327" cy="145" r="3.2"/><circle class="node--port" cx="365" cy="125" r="3.2"/>
+<circle class="node--power" cx="87" cy="229" r="3.2"/><circle class="node--power" cx="227" cy="209" r="3.2"/>
+<circle class="node--oil" cx="239" cy="311" r="3.2"/><circle class="node--oil" cx="135" cy="213" r="3.2"/>
 </g>
 <g class="uae-map__labels">
 <text x="292" y="200" text-anchor="end">ABU DHABI</text>
 <text x="373" y="98" text-anchor="end">DUBAI</text>
-<text class="uae-map__label--minor" x="318" y="128" text-anchor="end">SHARJAH</text>
-<text class="uae-map__label--minor" x="432" y="36" text-anchor="middle">RAS AL KHAIMAH</text>
-<text x="515" y="198" text-anchor="end">FUJAIRAH</text>
+<text class="uae-map__label--minor" x="430" y="80" text-anchor="start">SHARJAH</text>
+<text class="uae-map__label--minor" x="432" y="34" text-anchor="end">RAS AL KHAIMAH</text>
+<text x="478" y="128" text-anchor="end">FUJAIRAH</text>
 <text x="437" y="232" text-anchor="middle">AL AIN</text>
 <text x="87" y="248" text-anchor="middle">BARAKAH</text>
+<text x="227" y="225" text-anchor="middle" class="uae-map__label--minor">AL DHAFRA</text>
+<text x="135" y="202" text-anchor="middle" class="uae-map__label--minor">RUWAIS</text>
 <text x="239" y="327" text-anchor="middle">LIWA</text>
 </g>
 </svg>
@@ -8784,7 +8805,7 @@ letter-spacing: 0.09em;
 <li><i class="uae-map__swatch uae-map__swatch--oil"></i>Oil / Liwa and Ruwais</li>
 <li><i class="uae-map__swatch uae-map__swatch--port"></i>Ports / Khalifa Port, Jebel Ali</li>
 </ul>
-<figcaption class="uae-map__caption">Coastline: Natural Earth / 1:50m. Rail, energy and port markers are simplified for legibility, not for navigation.</figcaption>
+<figcaption class="uae-map__caption">Coastline: Natural Earth / 1:50m. The passenger line follows the coast; the east-coast link is schematic. Markers are simplified for legibility, not for navigation.</figcaption>
 </figure>
 <section class="timeline-events" aria-labelledby="events-title">
 <div class="timeline-events__inner">
@@ -10188,7 +10209,12 @@ chronoExpand.addEventListener("click", () => setChronoExpanded(!chrono.classList
     const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
     const entered = body.classList.contains("is-entered") && !body.classList.contains("gate-open");
     const atCentennial = centennial ? centennial.getBoundingClientRect().top < viewport * 0.56 : false;
-    const visible = Boolean(entered && (atCentennial || chronoState.awake || tourState.active || chrono.classList.contains("is-expanded")) && window.scrollY > chronoState.start - viewport * 0.48 && footerTop > viewport * 0.72);
+    const referenceZone = [document.querySelector(".uae-map"), document.querySelector(".timeline-events")].some((element) => {
+if (!element) return false;
+const rect = element.getBoundingClientRect();
+return rect.top < viewport * 0.62 && rect.bottom > viewport * 0.38;
+});
+const visible = Boolean(entered && !referenceZone && (atCentennial || chronoState.awake || tourState.active || chrono.classList.contains("is-expanded")) && window.scrollY > chronoState.start - viewport * 0.48 && footerTop > viewport * 0.72);
 
     if (visible !== chronoState.visible) {
       chronoState.visible = visible;
@@ -10208,7 +10234,7 @@ chronoExpand.addEventListener("click", () => setChronoExpanded(!chrono.classList
     if (chronoFill) chronoFill.style.width = (progress * 100).toFixed(3) + "%";
     if (chronoThumb) chronoThumb.style.left = (progress * 100).toFixed(3) + "%";
 
-    const year = yearAt(window.scrollY);
+    const year = atCentennial ? 2071 : yearAt(window.scrollY);
     let whole = Math.floor(year);
     let decimal = Math.round((year - whole) * 100);
     if (decimal >= 100) { whole += 1; decimal = 0; }
@@ -12354,10 +12380,11 @@ setChronoExpanded(true);
 
   const render = () => {
     const query = search.value.trim().toLowerCase();
-    const direction = sort.value === "new" ? -1 : 1;
+  const escapedQuery = query.replace(/[^a-z0-9]+/g, " ").trim();
+const direction = sort.value === "new" ? -1 : 1;
     const filtered = events.filter((event) => {
       if (!query) return true;
-      return [event.year, event.tag, event.title, event.body].join(" ").toLowerCase().includes(query);
+      return new RegExp("(^|[^a-z0-9])" + escapedQuery).test([event.year, event.tag, event.title, event.body].join(" ").toLowerCase());
     }).sort((a, b) => direction * (a.sortKey.localeCompare(b.sortKey) || a.year.localeCompare(b.year)));
 
     const fragment = document.createDocumentFragment();

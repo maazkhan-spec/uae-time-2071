@@ -4,6 +4,8 @@ An interactive UAE timeline from 2018 to 2026, carrying through to the 2071 cent
 
 **Live site:** https://uae-time-2071.vercel.app
 
+**Silent walkthrough:** https://github.com/maazkhan-spec/uae-time-2071/releases/download/walkthrough-v1/uae-time-2071-walkthrough.mp4
+
 ## The experience
 
 - The entry gate opens with four dates, so the first screen is already a story: VAT, the first Emirati in space, Hope, and the 2071 horizon.
@@ -45,17 +47,17 @@ Then visit http://127.0.0.1:4180. The page is a single self-contained file and w
 
 ## One project, five formats
 
-The overture includes a five-cell handoff — **Opening**, **People**, **Evidence**, **Future**, and **This timeline** — that places this site inside the class's five ways of telling the same story. This site is the date spine: the years, sources, and 2071 horizon the other four formats build on. The labels are working names and can be swapped for the final titles without changing the structure.
+The overture includes a five-cell handoff — **Short film / opening**, **Portrait wall / people**, **Data story / evidence**, **Physical model / future**, and **Interactive web / this timeline** — that places this site inside the class's five ways of telling the same story. This site is the date spine: the years, sources, and 2071 horizon the other four formats build on. The medium labels are working names and can be swapped for final team titles without changing the structure.
 
 ## The field guide
 
 Between the timeline and the 2071 horizon, three reference pieces add context without turning the page into a textbook:
 
 - **Between the chapters** — six cards for the moments the nine-year spine leaves out, from the 2016 Ministry of Happiness to the stories that never made headlines. The note on the section separates recorded context from reflective questions.
-- **The country, annotated** — an accurate UAE outline from Natural Earth's 1:50m countries data, with the national passenger network shown as a schematic and markers for ports, energy and oil sites. The map is a reading aid, not a navigation tool.
+- **The country, annotated** — a UAE outline from Natural Earth's 1:50m countries data, with the national passenger network shown as a schematic and colour-keyed markers for ports, energy and oil sites. The map is a reading aid, not a navigation tool; the east-coast connector is deliberately simplified.
 - **Every date, in one place** — a searchable, sortable register of every dated moment in the nine chapters, with links back to the chapter and its sources.
 
-The coastline is real; the rail line is deliberately simplified. The register is generated from the same chapter data, so it cannot drift out of sync with the story above.
+The coastline is real; the rail line and its east-coast connector are deliberately simplified and labelled as schematic. The register is generated from the same chapter data, so it cannot drift out of sync with the story above.
 
 ## Credits
 
