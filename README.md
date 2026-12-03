@@ -6,13 +6,16 @@ An interactive UAE timeline from 2018 to 2026, carrying through to the 2071 cent
 
 ## The experience
 
-- Scroll the timeline as a time machine, with a dial that locks at 2071.
+- The entry gate opens with four dates, so the first screen is already a story: VAT, the first Emirati in space, Hope, and the 2071 horizon.
+- Scroll the timeline as a time machine. A compact chronometer follows the scroll, shows the live year, and opens into the rail and tour controls only when you ask it to.
 - Follow the **60-second tour** from the entry screen, or press **T**.
 - Every year ends with a **Seed / 2071** line and a primary source link.
 - Build your own 2071 from three choices, then **download or share a QR-coded card**.
 - Collect all nine year stamps in the Class 6A passport.
 - Use the custom cursor, tilt cards, and era-aware interactions on desktop.
 - On mobile, swipe between years or use the year controls.
+
+Content is visible as soon as it enters the viewport, so fast scrolling never leaves a blank card waiting for an animation.
 
 ## A research trail, not a black box
 
@@ -39,6 +42,10 @@ python -m http.server 4180
 ```
 
 Then visit http://127.0.0.1:4180. The page is a single self-contained file and works offline once the web fonts have loaded.
+
+## One project, five formats
+
+The overture includes a five-cell handoff — **Opening**, **People**, **Evidence**, **Future**, and **This timeline** — that places this site inside the class's five ways of telling the same story. This site is the date spine: the years, sources, and 2071 horizon the other four formats build on. The labels are working names and can be swapped for the final titles without changing the structure.
 
 ## The field guide
 

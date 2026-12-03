@@ -7655,6 +7655,366 @@
 @media (max-width: 380px) {
   .uae-map__svg text { font-size: 17px; }
 }
+
+/* ---------- review pass: immediate dates, five-format handoff, calm chrome ---------- */
+.gate-facts {
+display: grid;
+grid-template-columns: repeat(4, minmax(0, 1fr));
+max-width: 680px;
+margin: 24px 0 0;
+padding: 0;
+list-style: none;
+border-top: 1px solid rgba(18, 61, 46, 0.22);
+border-bottom: 1px solid rgba(18, 61, 46, 0.22);
+}
+.gate-facts li {
+min-width: 0;
+padding: 11px 12px 10px;
+border-left: 1px solid rgba(18, 61, 46, 0.16);
+}
+.gate-facts li:first-child { border-left: 0; }
+.gate-facts b {
+display: block;
+font-family: var(--serif);
+font-size: 20px;
+font-weight: 600;
+line-height: 1;
+letter-spacing: -0.03em;
+color: #123d2e;
+}
+.gate-facts span {
+display: block;
+margin-top: 5px;
+font-family: var(--mono);
+font-size: 8px;
+line-height: 1.35;
+letter-spacing: 0.055em;
+text-transform: uppercase;
+color: rgba(18, 61, 46, 0.68);
+}
+.gate-facts + .gate-actions { margin-top: 26px; }
+
+.hero-context {
+display: flex;
+align-items: center;
+flex-wrap: wrap;
+gap: 6px 10px;
+margin: 20px 0 0;
+font-family: var(--mono);
+font-size: 9px;
+line-height: 1.5;
+letter-spacing: 0.035em;
+text-transform: uppercase;
+color: rgba(18, 61, 46, 0.64);
+}
+.hero-context > span {
+padding: 4px 7px;
+border: 1px solid rgba(18, 61, 46, 0.22);
+border-radius: 999px;
+color: #123d2e;
+}
+.hero-context a {
+color: #c2410c;
+text-decoration: none;
+border-bottom: 1px solid rgba(194, 65, 12, 0.42);
+}
+.hero-context a:hover { border-bottom-color: #c2410c; }
+
+.class-project {
+display: grid;
+grid-template-columns: minmax(0, 1.18fr) minmax(300px, 0.82fr);
+align-items: end;
+gap: clamp(24px, 4vw, 48px);
+margin-top: clamp(38px, 5.5vw, 64px);
+padding-top: clamp(22px, 3vw, 32px);
+border-top: 1.5px dashed rgba(18, 61, 46, 0.3);
+scroll-margin-top: 104px;
+}
+.class-project__head .mono {
+margin: 0 0 10px;
+font-size: 9px;
+letter-spacing: 0.12em;
+color: #0c8a52;
+}
+.class-project__head p:last-child {
+max-width: 58ch;
+margin: 0;
+font-size: 13px;
+line-height: 1.65;
+color: rgba(18, 61, 46, 0.74);
+}
+.class-project__head strong { color: #123d2e; font-weight: 600; }
+.class-project__spine {
+display: grid;
+grid-template-columns: repeat(5, minmax(0, 1fr));
+overflow: hidden;
+border: 1.5px solid #123d2e;
+border-radius: 12px;
+background: #fffdf6;
+box-shadow: 3px 3px 0 rgba(18, 61, 46, 0.12);
+}
+.class-project__spine span {
+display: flex;
+min-width: 0;
+flex-direction: column;
+gap: 4px;
+padding: 10px 9px 9px;
+border-left: 1px solid rgba(18, 61, 46, 0.16);
+}
+.class-project__spine span:first-child { border-left: 0; }
+.class-project__spine b {
+font-family: var(--serif);
+font-size: 19px;
+font-weight: 500;
+line-height: 1;
+letter-spacing: -0.03em;
+color: #123d2e;
+}
+.class-project__spine i {
+font-family: var(--mono);
+font-size: 7px;
+font-style: normal;
+line-height: 1.25;
+letter-spacing: 0.025em;
+text-transform: uppercase;
+color: rgba(18, 61, 46, 0.64);
+}
+.class-project__spine .is-here { background: #ffd23f; }
+.class-project__spine .is-here i { color: #123d2e; }
+
+/* content is never held blank while the reader is moving */
+.js .reveal,
+.js .reveal.is-visible {
+opacity: 1 !important;
+transform: none !important;
+transition: none !important;
+}
+.js .chapter-art.reveal,
+.js .chapter-copy.reveal { transition-delay: 0s !important; }
+
+/* the chronometer opens only when asked; otherwise it is a small edge pill */
+.chrono {
+left: auto;
+right: max(14px, env(safe-area-inset-right));
+bottom: max(14px, env(safe-area-inset-bottom));
+display: flex;
+width: auto;
+max-width: calc(100vw - 28px);
+gap: 8px;
+padding: 7px 9px 7px 11px;
+border-radius: 999px;
+transform: translateY(14px);
+transition: opacity 0.45s var(--ease), transform 0.45s var(--ease), width 0.28s var(--ease), border-radius 0.28s var(--ease);
+}
+.chrono.is-visible { transform: translateY(0); }
+.chrono__readout { min-width: 0; gap: 8px; }
+.chrono__readout-copy {
+position: relative;
+display: flex;
+min-width: 0;
+flex-direction: column;
+align-items: flex-start;
+gap: 1px;
+padding: 1px 14px 1px 0;
+border: 0;
+background: transparent;
+font: inherit;
+color: inherit;
+text-align: left;
+cursor: pointer;
+}
+.chrono__readout-copy:focus-visible {
+outline: 1px solid var(--gold-bright);
+outline-offset: 4px;
+border-radius: 5px;
+}
+.chrono__label { font-size: 7px; letter-spacing: 0.13em; color: rgba(18, 61, 46, 0.58); }
+.chrono__year { font-size: 23px; color: #123d2e; }
+.chrono__year i { font-size: 8px; }
+.chrono__lock { display: none !important; }
+.chrono__track, .chrono__target, .chrono__steps { display: none !important; }
+.chrono__chevron {
+position: absolute;
+right: 1px;
+top: 50%;
+width: 6px;
+height: 6px;
+margin-top: -4px;
+border-right: 1.5px solid rgba(18, 61, 46, 0.55);
+border-bottom: 1.5px solid rgba(18, 61, 46, 0.55);
+transform: rotate(45deg);
+transition: transform 0.25s var(--ease);
+}
+.chrono:hover .chrono__chevron,
+.chrono.is-expanded .chrono__chevron { transform: rotate(225deg); margin-top: -2px; }
+
+.chrono:hover,
+.chrono.is-expanded {
+display: grid;
+grid-template-columns: auto minmax(90px, 1fr) auto auto;
+width: min(680px, calc(100vw - 28px));
+gap: clamp(10px, 1.5vw, 18px);
+padding: 9px 14px 8px;
+border-radius: 20px;
+}
+.chrono:hover .chrono__track,
+.chrono.is-expanded .chrono__track { display: block !important; }
+.chrono:hover .chrono__target,
+.chrono.is-expanded .chrono__target { display: flex !important; }
+.chrono:hover .chrono__steps,
+.chrono.is-expanded .chrono__steps { display: flex !important; }
+.chrono.is-touring { border-color: rgba(217, 72, 15, 0.34); }
+
+/* presentation-scale details */
+.footer-signature__names {
+font-family: var(--serif) !important;
+font-weight: 600 !important;
+letter-spacing: -0.035em !important;
+}
+.centennial-copy .horizon-label {
+max-width: 42ch;
+padding: 10px 12px;
+border-color: rgba(255, 253, 246, 0.34);
+background: rgba(255, 253, 246, 0.09);
+color: rgba(255, 253, 246, 0.96);
+font-size: 13px;
+line-height: 1.6;
+}
+.horizon-label b { font-size: 10px; letter-spacing: 0.1em; }
+.countdown-head { font-size: 9.5px; }
+.countdown-cell span { font-size: 9.5px; letter-spacing: 0.08em; }
+.artifact-modal__eyebrow { font-size: 10px; letter-spacing: 0.1em; }
+.artifact-notes__head { font-size: 10px; letter-spacing: 0.08em; }
+.artifact-note-btn { min-height: 36px; font-size: 10px; letter-spacing: 0.055em; }
+.artifact-note-detail__meta { font-size: 10px; letter-spacing: 0.06em; }
+.artifact-nav { min-height: 38px; font-size: 10px; letter-spacing: 0.08em; }
+.artifact-dot { width: 30px; height: 30px; font-size: 9px; }
+.artifact-modal__note { font-size: 10px; letter-spacing: 0.035em; }
+.artifact-modal__keys { font-size: 9.5px; }
+
+@media (max-width: 760px) {
+.class-project { grid-template-columns: 1fr; align-items: start; gap: 20px; }
+.chrono {
+right: max(10px, env(safe-area-inset-right));
+bottom: max(9px, env(safe-area-inset-bottom));
+padding: 6px 8px 6px 10px;
+}
+.chrono:hover, .chrono.is-expanded {
+grid-template-columns: auto minmax(0, 1fr) auto;
+width: calc(100vw - 24px);
+gap: 10px;
+padding: 8px 11px;
+}
+.chrono__year { font-size: 21px; }
+.chrono__target { display: none !important; }
+}
+@media (max-width: 600px) {
+.gate-facts { grid-template-columns: 1fr 1fr; max-width: 440px; margin-top: 20px; }
+.gate-facts li { padding: 10px 10px 9px; }
+.gate-facts li:nth-child(odd) { border-left: 0; }
+.gate-facts li:nth-child(n+3) { border-top: 1px solid rgba(18, 61, 46, 0.16); }
+.gate-facts b { font-size: 18px; }
+.gate-facts span { font-size: 7.5px; }
+.hero-context { font-size: 8.5px; }
+.class-project__spine b { font-size: 17px; }
+.class-project__spine i { font-size: 6.5px; }
+.artifact-dot { width: 26px; height: 26px; font-size: 8px; }
+.artifact-note-btn { font-size: 9.5px; }
+}
+@media (max-width: 380px) {
+.gate-facts { grid-template-columns: 1fr 1fr; }
+.chrono:hover, .chrono.is-expanded { grid-template-columns: auto minmax(0, 1fr) auto; }
+.chrono__target { display: none !important; }
+}
+
+/* review pass 2: larger signal, tighter joins, a quieter dock */
+.gate-facts b { font-size: 22px; }
+.gate-facts span { font-size: 9px; line-height: 1.4; }
+.gate-facts li { padding: 12px 12px 11px; }
+.gate-foot, .gate-credit { font-size: 9px; }
+.hero-context { font-size: 10px; }
+.class-project__head .mono { font-size: 9.5px; }
+.class-project__spine b { font-size: 20px; }
+.class-project__spine i { font-size: 8.5px; line-height: 1.3; letter-spacing: 0.02em; }
+.overture { padding-bottom: clamp(48px, 6vw, 78px); }
+.timeline { padding-top: clamp(48px, 6vw, 78px); }
+.chrono__label { font-size: 8.5px; letter-spacing: 0.11em; }
+
+@media (max-width: 760px) {
+.gate-facts b { font-size: 20px; }
+.gate-facts span { font-size: 8.5px; }
+.gate-facts li { padding: 10px 10px 9px; }
+.gate-foot, .gate-credit { font-size: 8.5px; }
+.hero-context { font-size: 9.5px; }
+.class-project__spine b { font-size: 18px; }
+.class-project__spine i { font-size: 8px; }
+.overture { padding-bottom: 48px; }
+.timeline { padding-top: 52px; }
+.chrono:not(.is-expanded):not(:hover) .chrono__label { display: none; }
+.chrono__year { font-size: 22px; }
+.chrono__readout-copy { padding-right: 13px; }
+}
+
+/* review pass 3: the navigation and controls are readable too */
+.year-nav__label { margin-bottom: 16px; font-size: 10px; letter-spacing: 0.13em; }
+.year-link { gap: 12px; padding: 6px 0; font-size: 12px; letter-spacing: 0.05em; }
+.year-link__dot { width: 13px; height: 13px; }
+.year-nav::before { top: 36px; }
+.timeline { padding-top: clamp(40px, 5vw, 64px); }
+.timeline-intro { padding-top: 12px; }
+.art-inspect {
+min-height: 38px;
+padding: 9px 14px 9px 11px;
+font-size: 10px;
+letter-spacing: 0.09em;
+}
+.art-inspect__icon { width: 18px; height: 18px; font-size: 12px; }
+@media (max-width: 760px) {
+.timeline { padding-top: 42px; }
+.art-inspect { min-height: 36px; padding: 8px 12px 8px 10px; font-size: 9.5px; }
+}
+
+@media (max-width: 380px) {
+.class-project__spine span { padding: 9px 6px 8px; }
+.class-project__spine i { font-size: 7px; }
+}
+
+/* review pass 4: the dense registers and the long horizon stay readable */
+.timeline-events__count { font-size: 9.5px; }
+.timeline-events__date { font-size: 9.5px; }
+.timeline-events__date span { font-size: 8px; }
+.timeline-events__copy { font-size: 12px; }
+.timeline-events__copy strong { font-size: 12.5px; }
+.timeline-events__jump { font-size: 8.5px; }
+.timeline-events__empty { font-size: 10px; }
+.uae-map__head .mono { font-size: 9px; }
+.uae-map__svg text { font-size: 8.5px; }
+.uae-map__legend { font-size: 9.5px; }
+.uae-map__caption { font-size: 9px; }
+.century-marker > span { font-size: 10px; letter-spacing: 0.06em; }
+.century-marker > span b { font-weight: 600; }
+@media (max-width: 900px) {
+.century-marker--mid[data-century-year="2017"] > span { display: none; }
+.century-marker--mid[data-century-year="2021"] > span { display: block; font-size: 8.5px; }
+}
+@media (max-width: 760px) {
+.timeline-events__copy { font-size: 12.5px; }
+.uae-map__legend { font-size: 9.5px; }
+.uae-map__caption { font-size: 9px; }
+}
+@media (max-width: 520px) {
+.century-marker--mid[data-century-year="2021"] > span { font-size: 8px; }
+.century-marker--now > span { font-size: 8px; }
+.century-marker--end > span { font-size: 0; }
+.century-marker--end > span b { font-size: 9px; }
+}
+
+.century-marker--mid[data-century-year="2017"] > span { top: auto; bottom: 18px; }
+
+@media (max-width: 760px) {
+.chrono:hover .chrono__target,
+.chrono.is-expanded .chrono__target { display: none !important; }
+}
 </style>
 </head>
 <body>
@@ -7669,6 +8029,12 @@
       <p class="gate-kicker"><span class="status-dot" aria-hidden="true"></span> UAE / TIME <span class="gate-kicker__sep">/</span> A living archive</p>
       <p class="gate-title" id="gateTitle">Time travel<br><em>through a nation.</em></p>
       <p class="gate-deck" id="gateDeck">Nine defining years. One hundred years of horizon. Scroll becomes a time machine — from the Year of Zayed to the country’s centennial.</p>
+<ul class="gate-facts" aria-label="Four dates in the story">
+<li><b>2018</b><span>VAT begins</span></li>
+<li><b>2019</b><span>First Emirati in space</span></li>
+<li><b>2021</b><span>Hope reaches Mars</span></li>
+<li><b>2071</b><span>The centennial</span></li>
+</ul>
       <div class="gate-actions">
         <button class="enter-button" id="enterExperience" type="button">
           <span>Enter the timeline</span>
@@ -7688,7 +8054,7 @@
       <span>2018 — 2026</span>
       <span class="gate-foot__mid">Scroll / Time / Memory</span>
       <span>2071</span>
-      <p class="gate-credit">Made by Maaz, Steve, Ilan, Akshay, Joash <b>/</b> Class 6A</p>
+      <p class="gate-credit">Made by Maaz, Steve, Ilan, Akshay, Joash <b>/</b> Class 6A <b>/</b> One of five formats</p>
     </div>
   </div>
 </div>
@@ -7733,11 +8099,12 @@
     <button class="chrono__tour" id="chronoTour" type="button" aria-pressed="false" aria-label="Play the 60-second guided timeline tour" aria-keyshortcuts="T" title="Play guided tour">
       <span class="chrono__tour-icon" aria-hidden="true"></span>
     </button>
-    <div class="chrono__readout-copy" aria-hidden="true">
-      <span class="chrono__label">Chronometer</span>
-      <span class="chrono__year"><b id="chronoYear">2018</b><i id="chronoDec">.00</i></span>
-      <span class="chrono__lock" aria-hidden="true"><i></i>Locked / 2071</span>
-    </div>
+<button class="chrono__readout-copy" id="chronoExpand" type="button" aria-expanded="false" aria-controls="chronoTrack" aria-label="Open the chronometer timeline controls">
+<span class="chrono__label">Chronometer</span>
+<span class="chrono__year"><b id="chronoYear">2018</b><i id="chronoDec">.00</i></span>
+<span class="chrono__lock" aria-hidden="true"><i></i>Locked / 2071</span>
+<span class="chrono__chevron" aria-hidden="true"></span>
+</button>
   </div>
   <div class="chrono__track" id="chronoTrack">
     <div class="chrono__ticks" id="chronoTicks" aria-hidden="true"></div>
@@ -7762,8 +8129,9 @@
         <div class="hero-actions">
           <a class="btn btn--solid" href="#timeline">Enter 2018 <span aria-hidden="true">↓</span></a>
           <a class="btn btn--ghost" href="#centennial">The 2071 horizon <span aria-hidden="true">↗</span></a>
-        </div>
-        <div class="hero-metrics" aria-label="Timeline at a glance">
+</div>
+<p class="hero-context"><span>Class 6A / five formats</span> This site is the date spine. <a href="#class-project">How the five connect <span aria-hidden="true">↘</span></a></p>
+<div class="hero-metrics" aria-label="Timeline at a glance">
           <div class="hero-stat"><strong>09</strong><span>Years in focus<br>2018 — 2026</span></div>
           <div class="hero-stat"><strong>07</strong><span>Emirates<br>One union</span></div>
           <div class="hero-stat"><strong>2071</strong><span>The centennial<br>Horizon</span></div>
@@ -7876,8 +8244,21 @@
         <div class="fact"><span class="fact-num">1971</span><p>Six emirates unite to form the UAE. Ras Al Khaimah joins the federation the following year.</p></div>
         <div class="fact"><span class="fact-num">07</span><p>Abu Dhabi, Dubai, Sharjah, Ajman, Umm Al Quwain, Fujairah and Ras Al Khaimah.</p></div>
         <div class="fact"><span class="fact-num">2071</span><p>A centennial vision: the UAE as the best country in the world by its 100th year.</p></div>
-      </div>
-    </div>
+</div>
+<div class="class-project" id="class-project">
+<div class="class-project__head">
+<p class="mono">Class 6A / one project, five formats</p>
+<p><strong>Five routes through the same story.</strong> This timeline is the date spine — the years, sources and 2071 horizon the other four formats build on. They take different angles on the same years: the opening, the people, the evidence and the future.</p>
+</div>
+<div class="class-project__spine" role="list" aria-label="Five class formats; this site is the fifth">
+<span role="listitem"><b>01</b><i>Opening</i></span>
+<span role="listitem"><b>02</b><i>People</i></span>
+<span role="listitem"><b>03</b><i>Evidence</i></span>
+<span role="listitem"><b>04</b><i>Future</i></span>
+<span role="listitem" class="is-here"><b>05</b><i>This timeline</i></span>
+</div>
+</div>
+</div>
   </section>
 
   <section class="timeline" id="timeline" aria-labelledby="timeline-title">
@@ -8421,23 +8802,9 @@
 </div>
 </section>
 
-<section class="bridge" aria-labelledby="bridge-title">
-<div class="bridge-inner">
-<p class="mono bridge-label">04 / The horizon</p>
-<a class="bridge-year" href="#centennial" aria-label="Continue to the 2071 centennial">2071</a>
-<h2 id="bridge-title">The timeline does not end here.<br><em>It turns toward the future.</em></h2>
-<div class="bridge-thread" id="bridgeThread" hidden>
-<p class="bridge-thread__label">Undercurrent / <span id="bridgeThreadName">Above</span></p>
-<p class="bridge-thread__question" id="bridgeThreadQuestion">If the UAE can see the whole Earth, what will it choose to look at?</p>
-</div>
-<p class="bridge-hint">Scroll to cross <span aria-hidden="true">/</span> The Centennial</p>
-<p class="bridge-lock" aria-hidden="true"><span class="status-dot"></span> Signal acquired / 2071</p>
-</div>
-</section>
-
   <section class="centennial" id="centennial" aria-labelledby="centennial-title">
     <div class="centennial-inner">
-      <p class="section-id"><span class="section-id__num">05</span> Signal acquired / The centennial horizon</p>
+      <p class="section-id"><span class="section-id__num">04</span> Signal acquired / The centennial horizon</p>
 
       <div class="centennial-hero">
         <div class="centennial-big" aria-hidden="true">2071</div>
@@ -8454,7 +8821,7 @@
           <div class="century-fill" id="centuryFill"></div>
           <div class="century-marker century-marker--start century-marker--above" data-century-year="1971"><span><b>1971</b>The Union</span></div>
           <div class="century-marker century-marker--mid" data-century-year="2017"><span><b>2017</b>Plan launched</span></div>
-          <div class="century-marker century-marker--mid" data-century-year="2021"><span></span></div>
+          <div class="century-marker century-marker--mid" data-century-year="2021"><span><b>2021</b>Hope</span></div>
           <div class="century-marker century-marker--now century-marker--above" id="nowMarker" data-century-year="2026"><span><b>2026</b>Now</span></div>
           <div class="century-marker century-marker--end century-marker--above" data-century-year="2071"><span><b>2071</b>Centennial</span></div>
         </div>
@@ -8664,16 +9031,7 @@
         </div>
       </section>
 
-      <section class="cabinet" id="cabinet" aria-labelledby="cabinet-title">
-        <div class="cabinet-head">
-          <div>
-            <p class="mono cabinet-kicker">Annex / Nine plates</p>
-            <h2 id="cabinet-title">The <em>cabinet.</em></h2>
-          </div>
-          <p>The years behind us, kept as artefacts. Open any plate to inspect it closely — then carry the long view forward.</p>
-        </div>
-        <div class="cabinet-grid" id="cabinetGrid" role="group" aria-label="Nine artefact plates from 2018 to 2026"></div>
-      </section>
+
       <div class="centennial-final">
         <div>
           <p class="mono">The long view / 2071</p>
@@ -8781,7 +9139,7 @@
       <span>© 2026 / UAE Time</span>
       <span>Past, present, and the next horizon.</span>
       <span class="footer-shortcuts"><b>Keys</b> 1–9 years <i>/</i> T tour <i>/</i> G 2071 <i>/</i> C capsule <i>/</i> P passport</span>
-      <a href="#cabinet">The cabinet ↑</a>
+      <a href="#centennial">The 2071 horizon ↑</a>
       <a href="#top">Return to top ↑</a>
     </div>
   </div>
@@ -9675,6 +10033,7 @@
   const chronoDec = document.getElementById("chronoDec");
   const chronoInput = document.getElementById("chronoInput");
   const chronoTour = document.getElementById("chronoTour");
+const chronoExpand = document.getElementById("chronoExpand");
   const chronoLabel = chrono ? chrono.querySelector(".chrono__label") : null;
   const chronoLock = chrono ? chrono.querySelector(".chrono__lock") : null;
   const chronoFill = document.getElementById("chronoFill");
@@ -9689,6 +10048,21 @@
   const chronoState = { start: 0, end: 1, bridgeTop: 0, points: [], visible: false, scrubbing: false, awake: true, hover: false, idleTimer: 0, lastText: "", lastWhole: null, tickTimer: 0 };
   const chronoThread = { years: [], accent: "" };
   const tourState = { active: false, index: 0, timer: 0 };
+
+const setChronoExpanded = (expanded) => {
+if (!chrono) return;
+chrono.classList.toggle("is-expanded", expanded);
+if (!expanded && chronoExpand && document.activeElement === chronoExpand) chronoExpand.blur();
+wakeChrono();
+if (chronoExpand) {
+chronoExpand.setAttribute("aria-expanded", expanded ? "true" : "false");
+chronoExpand.setAttribute("aria-label", expanded ? "Close the chronometer timeline controls" : "Open the chronometer timeline controls");
+}
+};
+
+if (chronoExpand) {
+chronoExpand.addEventListener("click", () => setChronoExpanded(!chrono.classList.contains("is-expanded")));
+}
 
   const buildChapterSteps = () => {
     if (!chapters.length || !centennial) return;
@@ -9814,7 +10188,7 @@
     const footerTop = footer ? footer.getBoundingClientRect().top : Infinity;
     const entered = body.classList.contains("is-entered") && !body.classList.contains("gate-open");
     const atCentennial = centennial ? centennial.getBoundingClientRect().top < viewport * 0.56 : false;
-    const visible = Boolean(entered && (atCentennial || (chronoState.awake || tourState.active)) && window.scrollY > chronoState.start - viewport * 0.48 && footerTop > viewport * 0.72);
+    const visible = Boolean(entered && (atCentennial || chronoState.awake || tourState.active || chrono.classList.contains("is-expanded")) && window.scrollY > chronoState.start - viewport * 0.48 && footerTop > viewport * 0.72);
 
     if (visible !== chronoState.visible) {
       chronoState.visible = visible;
@@ -9868,7 +10242,7 @@
       }
       chronoState.awake = false;
       updateChrono();
-    }, 2600);
+    }, 1100);
   };
 
   const scrollToProgress = (progress) => {
@@ -9912,6 +10286,7 @@
     tourState.active = false;
     window.clearTimeout(tourState.timer);
     if (chrono) chrono.classList.remove("is-touring");
+setChronoExpanded(false);
     if (chronoTour) {
       chronoTour.setAttribute("aria-pressed", "false");
       chronoTour.setAttribute("aria-label", "Play the 60-second guided timeline tour");
@@ -9944,6 +10319,7 @@
     tourState.index = atEnd ? 0 : tourChapterIndex();
     tourState.active = true;
     if (chrono) chrono.classList.add("is-touring");
+setChronoExpanded(true);
     if (chronoTour) {
       chronoTour.setAttribute("aria-pressed", "true");
       chronoTour.setAttribute("aria-label", "Pause the guided timeline tour");
