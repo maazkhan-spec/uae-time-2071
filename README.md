@@ -45,10 +45,6 @@ python -m http.server 4180
 
 Then visit http://127.0.0.1:4180. The page is a single self-contained file and works offline once the web fonts have loaded.
 
-## One project, five formats
-
-The overture includes a five-cell handoff — **Short film / opening**, **Portrait wall / people**, **Data story / evidence**, **Physical model / future**, and **Interactive web / this timeline** — that places this site inside the class's five ways of telling the same story. This site is the date spine: the years, sources, and 2071 horizon the other four formats build on. The medium labels are working names and can be swapped for final team titles without changing the structure.
-
 ## The field guide
 
 Between the timeline and the 2071 horizon, three reference pieces add context without turning the page into a textbook:
